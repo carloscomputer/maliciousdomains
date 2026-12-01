@@ -1,4 +1,4 @@
-! CyberPlusSecurity DNS Blockliste (AdGuard) – Stand: 2026-12-01 12:17:01
+! CyberPlusSecurity DNS Blockliste (AdGuard) – Stand: 2026-12-01 14:25:53
 ||0--0-0-0apache-metric-ejemplo.supertms.com^
 ||0--4.com^
 ||0--d.com^
@@ -24000,7 +24000,6 @@
 ||17248.com^
 ||17248a.com^
 ||1724ky.com^
-||17251w.weebly.com^
 ||17252.com^
 ||1725292880.rsc.cdn77.org^
 ||1725ky.com^
@@ -167438,7 +167437,6 @@
 ||830517-crypto.com^
 ||83058.cfd^
 ||83069a.com^
-||8307999.fls.doubleclick.net^
 ||830830.vip^
 ||830833.xyz^
 ||83088.com^
@@ -194937,7 +194935,6 @@
 ||a.rohde-schwarz.com.cn^
 ||a.rojinacenter.com^
 ||a.rowlandspharmacy.co.uk^
-||a.rs6.net^
 ||a.rule34.porn^
 ||a.rutube.ru^
 ||a.rw10srv.com^
@@ -203730,6 +203727,7 @@
 ||ac-chatbot.freebie-ac.jp^
 ||ac-corsse.weebly.com^
 ||ac-daisy-disc-flash-f40c093a.s3.us-east-2.amazonaws.com^
+||ac-dijon-login.weebly.com^
 ||ac-ebis-otrk.usen.com^
 ||ac-ebis-stb.usen.com^
 ||ac-ebis-uhome.usen.com^
@@ -244532,7 +244530,6 @@
 ||allegro-lokalnie.9g394g34.click^
 ||allegro-lokalnie.aukcj78995-f09.lat^
 ||allegro-lokalnie.az06.top^
-||allegro-lokalnie.black951ibg.sbs^
 ||allegro-lokalnie.bm521.cc^
 ||allegro-lokalnie.iuj772.sbs^
 ||allegro-lokalnie.liftfb8u.cfd^
@@ -244546,7 +244543,6 @@
 ||allegro-lokalnie.optimaleasy282.cfd^
 ||allegro-lokalnie.pawcreek.sbs^
 ||allegro-lokalnie.pl-589679353.lol^
-||allegro-lokalnie.pl-648395.cfd^
 ||allegro-lokalnie.pl-72623.click^
 ||allegro-lokalnie.pl-757429.cfd^
 ||allegro-lokalnie.pl-904326.cfd^
@@ -244559,7 +244555,6 @@
 ||allegro-lokalnie.pl-ogloszenie-prywatne75634534.click^
 ||allegro-lokalnie.pl-ogloszenie-prywatne78865449.click^
 ||allegro-lokalnie.pl-ogloszenie7326475176.shop^
-||allegro-lokalnie.pl-smart758718581.pl^
 ||allegro-lokalnie.poiu23810-g34.lat^
 ||allegro-lokalnie.pristup.click^
 ||allegro-lokalnie.qlu886.sbs^
@@ -244717,7 +244712,6 @@
 ||allegro.45325.sbs^
 ||allegro.459g98490g948.click^
 ||allegro.4752399ff9.pl^
-||allegro.4939h45.forum^
 ||allegro.52300t92g3223.qpon^
 ||allegro.523244.click^
 ||allegro.53423199gg88.biz^
@@ -244781,6 +244775,7 @@
 ||allegro.9360435109827.click^
 ||allegro.937016.click^
 ||allegro.9392130120.casa^
+||allegro.93lk38rezerwacja.top^
 ||allegro.9458323ffo.beauty^
 ||allegro.94832432vv.pl^
 ||allegro.9499239fiiuf.shop^
@@ -244815,6 +244810,7 @@
 ||allegro.com-numerbiletu83219313.sbs^
 ||allegro.copa29192.pl^
 ||allegro.cro32i98299.study^
+||allegro.dbbdbdd.sbs^
 ||allegro.dbbdw.shop^
 ||allegro.dbdbw.shop^
 ||allegro.dig82391.buzz^
@@ -244857,7 +244853,6 @@
 ||allegro.ifeu723182.pl^
 ||allegro.innpozycja543412.sbs^
 ||allegro.iof0e189281.biz^
-||allegro.iop30239128.skin^
 ||allegro.ipr182912.help^
 ||allegro.ipvi372912-f32.surf^
 ||allegro.irp3192-g40.help^
@@ -244893,13 +244888,11 @@
 ||allegro.lokalna-49382.sbs^
 ||allegro.lokalna-858304.sbs^
 ||allegro.lokalna-958204.sbs^
-||allegro.lokalna-ofera5982531.top^
 ||allegro.lokalna-oferta1931462.ink^
 ||allegro.lokalna-oferta23761.lol^
 ||allegro.lokalna-oferta789459.xyz^
 ||allegro.lokalna-ofeta893724781.cfd^
 ||allegro.lokalna0340-902.shop^
-||allegro.lokalna1745631.lol^
 ||allegro.lokalna3189.sbs^
 ||allegro.lokalne-oferty8423.sbs^
 ||allegro.look829201.surf^
@@ -244930,7 +244923,6 @@
 ||allegro.ofe.lol^
 ||allegro.ofe24.sbs^
 ||allegro.ofe2838h56.pl^
-||allegro.ofe83204.sbs^
 ||allegro.ofer93201.club^
 ||allegro.ofera-lokala1921111245.top^
 ||allegro.ofert237h845h456.click^
@@ -245037,7 +245029,6 @@
 ||allegro.pl-nowy-regulami3618.gra-sc.co.id^
 ||allegro.pl-nowy-regulamin4679.norbind.com^
 ||allegro.pl-numerbiletu32138491.sbs^
-||allegro.pl-oferta-3283-8415-3821.sbs^
 ||allegro.pl-oferta-7461-3819-3842.sbs^
 ||allegro.pl-oferta-9312-39123-342132-2312.sbs^
 ||allegro.pl-oferta-prywatna92383.cfd^
@@ -245093,7 +245084,6 @@
 ||allegro.pll453f0le34k2n.shop^
 ||allegro.plll45543vd4392.click^
 ||allegro.plszybkie-zakupy-aukcja230.top^
-||allegro.pm-auth78333i1.top^
 ||allegro.pm-oferta639205.cyou^
 ||allegro.pm-ofertanr92753.cyou^
 ||allegro.pm-offera12812.top^
@@ -245178,6 +245168,7 @@
 ||allegro.sma921390010-g4.click^
 ||allegro.smar012912-30.click^
 ||allegro.smar01298012-21.quest^
+||allegro.smar0192102-1219.help^
 ||allegro.smar023029-20.surf^
 ||allegro.smar0239218848001-32.qpon^
 ||allegro.smar0329120gg.casa^
@@ -245259,7 +245250,6 @@
 ||allegrohandel.no^
 ||allegroidn.com^
 ||allegroin.vip^
-||allegrolokainie.348239h.lol^
 ||allegrolokainie.73826.shop^
 ||allegrolokainie.dobark324.cfd^
 ||allegrolokainie.flow504.cfd^
@@ -245292,7 +245282,6 @@
 ||allegrolokalne.lokalna-ofeta893724781.cfd^
 ||allegrolokalne.pl-45901841214.lol^
 ||allegrolokalne.pl-58791879534.sbs^
-||allegrolokalne.pl-84382.click^
 ||allegrolokalne.pl-ogloszenie-prywatne748362548.click^
 ||allegrolokalne.pl-ogloszenie-prywatne785625394.click^
 ||allegrolokalnie.004852.vu^
@@ -245453,6 +245442,7 @@
 ||allegrolokalnie.92sqxv284qvs37l8be5.cfd^
 ||allegrolokalnie.931831317221828222.sbs^
 ||allegrolokalnie.937016.click^
+||allegrolokalnie.93lk38rezerwacja.top^
 ||allegrolokalnie.98124.shop^
 ||allegrolokalnie.982051.sbs^
 ||allegrolokalnie.98364.me^
@@ -245498,14 +245488,13 @@
 ||allegrolokalnie.cmo382012-4502-1.help^
 ||allegrolokalnie.com-17892.lol^
 ||allegrolokalnie.com-numerbiletu128312391.sbs^
-||allegrolokalnie.com-numerbiletu213993712.sbs^
 ||allegrolokalnie.com-numerbiletu283993712.sbs^
 ||allegrolokalnie.com-numerbiletu3821831923.sbs^
 ||allegrolokalnie.com-numerbiletu83219313.sbs^
 ||allegrolokalnie.com-ogloszenie-18339662-dla-ciebie.click^
+||allegrolokalnie.dbbdbdd.sbs^
 ||allegrolokalnie.dbbdw.shop^
 ||allegrolokalnie.ddbdw.shop^
-||allegrolokalnie.di-dostawczak928016.cyou^
 ||allegrolokalnie.directhttps-pl.sbs^
 ||allegrolokalnie.dk-31431941.sbs^
 ||allegrolokalnie.dk-931ogloszezeniexs734.cyou^
@@ -245560,7 +245549,6 @@
 ||allegrolokalnie.id457iadn7d92bd2.sbs^
 ||allegrolokalnie.idealdash231.cfd^
 ||allegrolokalnie.ij0943ji9rjom32.shop^
-||allegrolokalnie.ikupteraz.shop^
 ||allegrolokalnie.illpodkategoria832423.sbs^
 ||allegrolokalnie.imnn5214124.sbs^
 ||allegrolokalnie.innpodoferta876543.sbs^
@@ -245632,7 +245620,6 @@
 ||allegrolokalnie.lokalna-oferta23761.lol^
 ||allegrolokalnie.lokalna-oferta94291.cfd^
 ||allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop^
-||allegrolokalnie.lokalna-ofeta1224178.lol^
 ||allegrolokalnie.lokalna-ofeta16xv0y2j00475.shop^
 ||allegrolokalnie.lokalna-ofeta16xv0y2j70n.shop^
 ||allegrolokalnie.lokalna-ofeta1983291.sbs^
@@ -245673,7 +245660,6 @@
 ||allegrolokalnie.nr-n82-ms3-934-t2m.sbs^
 ||allegrolokalnie.o102020282.sbs^
 ||allegrolokalnie.o10202030.sbs^
-||allegrolokalnie.o10202038.shop^
 ||allegrolokalnie.o10303010.sbs^
 ||allegrolokalnie.o10303082.sbs^
 ||allegrolokalnie.o108940.shop^
@@ -245691,7 +245677,6 @@
 ||allegrolokalnie.ofera-0001938x1.top^
 ||allegrolokalnie.ofera-2939.lol^
 ||allegrolokalnie.ofera-lokala912.top^
-||allegrolokalnie.ofert798203.sbs^
 ||allegrolokalnie.ofert894401.sbs^
 ||allegrolokalnie.oferta-181674.cfd^
 ||allegrolokalnie.oferta-2113658.cfd^
@@ -245730,7 +245715,6 @@
 ||allegrolokalnie.oferta-9578.sbs^
 ||allegrolokalnie.oferta-9842.shop^
 ||allegrolokalnie.oferta-lokalana864592523.shop^
-||allegrolokalnie.oferta-lokalna-pl.cfd^
 ||allegrolokalnie.oferta-nr127837.sbs^
 ||allegrolokalnie.oferta-nr32873292.sbs^
 ||allegrolokalnie.oferta-nr73822913.sbs^
@@ -245871,7 +245855,6 @@
 ||allegrolokalnie.ogoszenie-95176195.sbs^
 ||allegrolokalnie.okazja-na-lato-2026-56hkgrvec.sbs^
 ||allegrolokalnie.okazje43241156.shop^
-||allegrolokalnie.okazjee-429285.shop^
 ||allegrolokalnie.oplackoszyk.sbs^
 ||allegrolokalnie.oplata9120378523.sbs^
 ||allegrolokalnie.oswps.sbs^
@@ -245949,7 +245932,6 @@
 ||allegrolokalnie.pl-5546423.click^
 ||allegrolokalnie.pl-555272h56238oferta44131415142333.sbs^
 ||allegrolokalnie.pl-5634894539845982923-fast.click^
-||allegrolokalnie.pl-5638041.xyz^
 ||allegrolokalnie.pl-567f786.sbs^
 ||allegrolokalnie.pl-56891859123.lol^
 ||allegrolokalnie.pl-569306.rest^
@@ -245983,7 +245965,6 @@
 ||allegrolokalnie.pl-8941.icu^
 ||allegrolokalnie.pl-89756111.sbs^
 ||allegrolokalnie.pl-93283-szybki.click^
-||allegrolokalnie.pl-942114.cfd^
 ||allegrolokalnie.pl-943293.sbs^
 ||allegrolokalnie.pl-962344.sbs^
 ||allegrolokalnie.pl-9691254.rest^
@@ -246006,7 +245987,6 @@
 ||allegrolokalnie.pl-id-offer-6983-742-5712.sbs^
 ||allegrolokalnie.pl-jesienneoferty23513.sbs^
 ||allegrolokalnie.pl-koszyk01.shop^
-||allegrolokalnie.pl-kup-teraz6543356433.cfd^
 ||allegrolokalnie.pl-lkln.shop^
 ||allegrolokalnie.pl-lokalnie92.shop^
 ||allegrolokalnie.pl-los.sbs^
@@ -246133,7 +246113,6 @@
 ||allegrolokalnie.pl-xbox-series-x-oferta1456.sbs^
 ||allegrolokalnie.pl-xbox-series-x-oferta2224.sbs^
 ||allegrolokalnie.pl-xbox-series-x-oferta2874.cfd^
-||allegrolokalnie.pl-zakup.shop^
 ||allegrolokalnie.pl-zakupy01291.top^
 ||allegrolokalnie.pl-zakupy23875.sbs^
 ||allegrolokalnie.pl-zakupy54546767.top^
@@ -246184,7 +246163,6 @@
 ||allegrolokalnie.pl93691qz5892609n2831.rest^
 ||allegrolokalnie.pl9543.shop^
 ||allegrolokalnie.plkupteraz.shop^
-||allegrolokalnie.plkupteraz232713614.sbs^
 ||allegrolokalnie.pll-firmowo47456.icu^
 ||allegrolokalnie.pll453fds32433sd30d2378.shop^
 ||allegrolokalnie.plls5ljjrltda71gjk.shop^
@@ -246231,7 +246209,6 @@
 ||allegrolokalnie.pwpwwp.sbs^
 ||allegrolokalnie.ql-ixx1.top^
 ||allegrolokalnie.qnm013tndas32.sbs^
-||allegrolokalnie.reservationpoland-pl.cfd^
 ||allegrolokalnie.rezerwacja175798.click^
 ||allegrolokalnie.rezerwacja2048.sbs^
 ||allegrolokalnie.rezerwacja281095.click^
@@ -275053,7 +275030,6 @@
 ||aonunited.com^
 ||aonwin.xyz^
 ||aonwkoehgvknylq.xyz^
-||aonzzen.help^
 ||aoo-google.hl.cn^
 ||aoo-wps.com.cn^
 ||aoo.com.mx^
@@ -283035,7 +283011,6 @@
 ||app.centurymotors.biz^
 ||app.cenzoryr.com^
 ||app.cetuszones.icu^
-||app.cgd.pt^
 ||app.chaarmant.at^
 ||app.chaingpt.cam^
 ||app.chaingpt.de^
@@ -283569,7 +283544,6 @@
 ||app.livelopresente.live^
 ||app.livelopresentes.live^
 ||app.lktecno.com^
-||app.loanspq.com^
 ||app.logrocket.com^
 ||app.longbeachstate.com^
 ||app.lucklake.com^
@@ -300672,7 +300646,6 @@
 ||assets.9gtb.com^
 ||assets.abbi.io^
 ||assets.activity.windows.com^
-||assets.adobe.com^
 ||assets.adventivecdn.com^
 ||assets.agoradoc.com.br^
 ||assets.ahmybid.net^
@@ -305476,7 +305449,6 @@
 ||attat88.weebly.com^
 ||attavibe.shop^
 ||attbeacon.vettafi.com^
-||attblablufhnfg.boxmode.io^
 ||attbusiness.typeform.com^
 ||attcadastrobradescopj.digital^
 ||attcardpdate.firebaseapp.com^
@@ -305805,7 +305777,6 @@
 ||attrqqbnbjxkg.website^
 ||attruleta.com^
 ||attserviceupdate11.boxmode.io^
-||attsigninportal.boxmode.io^
 ||attsrngximiak.space^
 ||attsyncs.w3spaces.com^
 ||atttavhthbwgphriv.org^
@@ -324630,12 +324601,16 @@
 ||bafilerinixtrade.com^
 ||bafkreia5iln5dqpy2fejobjp2ojo2rkduchw2tv7xdfjrhhbfovvyzhp2i.ipfs.inbrowser.link^
 ||bafkreia5kmnngy2asodeykgb6xqd6k2jlo5zhd6ky5fn7n35mrtt3jzuyy.ipfs.inbrowser.link^
+||bafkreiagoczk7k6dffiz4t6zsrrcgrwprmrreik5y25hpivko3crpu4pl4.ipfs.dweb.link^
+||bafkreiajaetjstjikaldcr7c77qfhamjoiuwpeqxhrym53ldcxow37wbge.ipfs.dweb.link^
 ||bafkreial2cuys7iusfolkwwkfnlitggozipsvdyq7lg4wo4z7twzjjbk6y.ipfs.dweb.link^
 ||bafkreiansriafpvr7byrrs2i6dqcvdnumn.vercel.app^
+||bafkreiat2ce2y2rjxsezavcicrqqrlyube3is3zbbkt2gsdv5noaujnt3u.ipfs.dweb.link^
 ||bafkreiat5ewo7rnt2ayauseawhqwmowngmlajuwnyqg2sr5hp6pzv3ljte.ipfs.inbrowser.link^
 ||bafkreiavkvfuc2z5zfuxb7o7b2yk7tykhdpmcaazw33nxzqmn3vzaoyjaq.ipfs.dweb.link^
 ||bafkreiaw2zbqjievgcpb4he5eszrusetin4an5huv4fgumzx2mavjrrj4q.ipfs.inbrowser.link^
 ||bafkreiaykycusabvc5zoe4bdcqc3kfxm2jrxtlpn26yaegvof7l4w7jii4.ipfs.inbrowser.link^
+||bafkreiazfxm573hs5m2cmctszl4syilt56zidvgezpo2ifhxs4a6i4ahi4.ipfs.dweb.link^
 ||bafkreiazq7ckyeagrmp7dqlxzm7xgwoulopkutbyu7vfqiljuxho3mdcb4.ipfs.inbrowser.link^
 ||bafkreib2ofz55l4gjzluimk6wkhcxlj2avfmbmkjlsp442cnzirap3ckjy.ipfs.inbrowser.link^
 ||bafkreibaruzrya66ghfxqeswagysclgd4jsmncckgzo2zx4mm6z4suszm4.ipfs.inbrowser.link^
@@ -324644,16 +324619,22 @@
 ||bafkreibf6mx7li6y5bwb42cvyv5xyhfdbqah32wxmkfoatpjbgyuzmh4pu.ipfs.dweb.link^
 ||bafkreibfrnsxjxquhulmbtbztmoadplcwamczziuqn2a7qnrum3ldqhpie.ipfs.inbrowser.link^
 ||bafkreibozmjgglrc6g2oau2j4ttx2akmu4x5wakbot2lj6rhxvrcbxxvgy.ipfs.inbrowser.link^
+||bafkreibv36fzacm5fiwswmcqflobyz72cwfauk4vt6h62ykofkj2yowtkm.ipfs.dweb.link^
 ||bafkreic4c7u5oaqjvm3r2em7ugc2pnf4aqnxhb2h57dhl7w4risoadyym4.ipfs.inbrowser.link^
 ||bafkreic7572lnt6fesu67iooaoubzt4ydqeeg3lfekigs5mxlimi6lq574.ipfs.dweb.link^
 ||bafkreicajjdnh5i4cm7uvvfed7umme526dlodwfq4epts72g2g3inwggge.ipfs.dweb.link^
 ||bafkreicf3ir3tswfpviab3yuy7kncbmzwo3zqn2ik3d4qzjo4j77bchnky.ipfs.dweb.link^
 ||bafkreicf7u63fffew5buejmxwltgkvnsyqbnkbcrbrx2bfvw72j2hqy3gu.ipfs.dweb.link^
 ||bafkreicfdaspjd2h45y7j3v4ro5fpur7gcfuktkjlamebtozurc5grfxn4.ipfs.inbrowser.link^
+||bafkreicfsr6d7de5run7zvuoeqf6z4bjgf3udt2phxlailejljk5byhpwm.ipfs.dweb.link^
+||bafkreicmnxcf5d56xe5k5qsqpvpsiya22lwkqra5g566qjzf45obbo23uq.ipfs.dweb.link^
 ||bafkreicqp3hmj7ppu6yyozshlhdacb4ucv2w6cuyfmq3wnafupzbpq2zom.ipfs.inbrowser.link^
 ||bafkreicrajg7ecnrxbgwcdayhyzemwxmv76owwhy45m6rbkyjikinuxk5e.ipfs.inbrowser.link^
 ||bafkreicro2whebnx7l7spq5lljamkp2gmfshanufz4vdskn3a3i7gr6ec4.ipfs.inbrowser.link^
 ||bafkreictz7kpacg2tfuze7grweuinuc52akknqh2wko53odwelfaqef4xq.ipfs.inbrowser.link^
+||bafkreicvq2khbgparyt2mmltuq2b663kvjiom46vpfyglbhttphxa752pe.ipfs.dweb.link^
+||bafkreicwajvmday2addti7dhtdtdhs62ust7kuetm7n32ftij7jmxnnfyi.ipfs.dweb.link^
+||bafkreicwazvbviqqdmdsvqy2qph2clc7p6aazl3uphhqibmgwhueuki6sm.ipfs.dweb.link^
 ||bafkreicxin6eoncrmchqeupuuds3hev3uyiwsvhejbqtgwunclrk6cnr54.ipfs.dweb.link^
 ||bafkreiczrmvy55blrvmwqyip2x4fzw5w4734lubjux2hwj6p4liush35su.ipfs.dweb.link^
 ||bafkreid4erohbbgwhwnctxqaquvaf27bjjjvdz5kypzxfa7k7giniu5rua.ipfs.inbrowser.link^
@@ -324667,15 +324648,20 @@
 ||bafkreidxocuni6zes524krtquu3ygg73ipo56bskpijjpmrtymklaljw74.ipfs.inbrowser.link^
 ||bafkreidyx2uswi3gwkjwum6tqsoo5idvpkd7exuetrettt2bjsh2baal7e.ipfs.inbrowser.link^
 ||bafkreie3dkb7ivr7xf5svrkadxxnawudzlxt2x4vayuenyrp2odgwtn46y.ipfs.inbrowser.link^
+||bafkreieb4wcvsbxcg4ms3c2nzlie6kz3oykwjgo25ntqqkass7r2vprzge.ipfs.dweb.link^
 ||bafkreied6z7pkfant3o2hm4xy2hywspgy3lv7fjpfc7ck5ks4htojquzxq.ipfs.inbrowser.link^
 ||bafkreiedglq4jgcgqoxjap7rswpqoxaepcv6szm47h6koe6uhzhxnrfqhy.ipfs.dweb.link^
 ||bafkreiefqggym253aiico6z2omg33x645ap4lfhuzduo6vghiqelqizfuq.ipfs.inbrowser.link^
 ||bafkreiefv2e4letocbiyseqmghgke6kiuq3yldv6xromlkpezzvwi7pk74.ipfs.inbrowser.link^
+||bafkreiefwzlq4g5vglf66rqktun7meglvgk7xdqvspdcc3vwkz3wk574eu.ipfs.dweb.link^
 ||bafkreiegsclew3idjpxju5cvalsqoijngiqtyrdrg66wkvc3nit7wd3mvm.ipfs.dweb.link^
 ||bafkreiel3no5gilkaxq2q4d5zyw7fg6cp5ad44wvfmh6nm7ebqlifwixi4.ipfs.dweb.link^
+||bafkreiemrnrgn45nivoakfuqver4edkolhczjklvtql6g55uvekkkw5x5u.ipfs.dweb.link^
 ||bafkreieqwlxcg3fa4evsrfje4wfj2staylce33jvirpl7pebamwfniq2pq.ipfs.dweb.link^
 ||bafkreieqybgmcmbzg3mmazv7zmthh7jb6wbttptn5vrf7gunlm6csplvxq.ipfs.inbrowser.link^
 ||bafkreieuppnis4b642d6unwnrdzyk4rw42k77sgak24axfpciyj5evrmx4.ipfs.inbrowser.link^
+||bafkreiez5fruf76wbn4zuz2mrdg5rbop7ws5qj5zv47vf4325scrvya6by.ipfs.dweb.link^
+||bafkreif2iekwddruoxvupittafrix6a7dns6ywmjqakk7phkudzcmdcroi.ipfs.dweb.link^
 ||bafkreif2noq64epia5cmqq5rk5zdzr3466ylkr5xez2r56p27os2vihedi.ipfs.dweb.link^
 ||bafkreif3gm5xhggs5pawoxjdgjmpbuw4hzoxf3zuff55fo523xjicsftdu.ipfs.inbrowser.link^
 ||bafkreif47ebftby53sqjgmvfhrj3ur4bcaq2q5zearckb4fdkwvoef5v2m.ipfs.inbrowser.link^
@@ -324683,6 +324669,7 @@
 ||bafkreif53ncude4ebyiwztjytjovx4bscmgigkmy2sob27fhnassk4tcxq.ipfs.dweb.link^
 ||bafkreif5ui6nngpbzfm6guhbydjadi3ohxvtpzjuz65qdniaqw3r6mdpo4.ipfs.dweb.link^
 ||bafkreif64zbl6p7zoogxzv3r7rs3ibw2y3uzrgjh2swn6l5eksqrud3dcu.ipfs.inbrowser.link^
+||bafkreifauqiokl3cgftadv5v47bkhrwlesuetteheved7iwngmkpjukazy.ipfs.dweb.link^
 ||bafkreifcylkjgxkuzpz76hsnnrhvip7te22vowslznqjl2qqol4rp6wvlm.ipfs.inbrowser.link^
 ||bafkreifo7a2eobwg2psqnwd7tnhgzdiyonu2td4j63ov3tpg3a4bkfp42q.ipfs.inbrowser.link^
 ||bafkreifqv3ktdi6tm3mxs7xcpeeeqnbfdazqgimntlrhyiw7xpaujqfp2u.ipfs.inbrowser.link^
@@ -324690,7 +324677,9 @@
 ||bafkreig3xlbjjcepgryazsithnlhvetlygghtvn6xf3mgtwvktsf4xe4te.ipfs.inbrowser.link^
 ||bafkreig4ebdwjdstcq3iehi3fgcsavoae2rju37s2rmmq5ylkcr5x3i3xm.ipfs.dweb.link^
 ||bafkreig4enaa6xyt5pltayxrmspveaf6zxwcpjderbipioc7yvelyfhdmi.ipfs.dweb.link^
+||bafkreigad2mpjeilddb2jlmf3ne7xm33i6jomon3tghs6tz4dui7q5lzeq.ipfs.dweb.link^
 ||bafkreight6ngbu4st7ctluhkxaovnu5bh64bwrhxs4sitjfsjj6ogscyim.ipfs.inbrowser.link^
+||bafkreigkglqfircraykmv32voqesu7ewyaqtzukdsyrxezu7xtwt2zqzsm.ipfs.dweb.link^
 ||bafkreiglpn3437jljvdrwhq3veggfvmsiejrdaaz7m2c2s5tqmhbdcwnl4.ipfs.inbrowser.link^
 ||bafkreiglwl35joa3ltqksgj4lceyczj32dzuv3hucwhoasazdfvi7wpgoa.ipfs.inbrowser.link^
 ||bafkreiglx3hlsvrx3s2ft6h5dye3knmlxecwwvvuayp2tas4didyij7jna.ipfs.dweb.link^
@@ -324699,6 +324688,7 @@
 ||bafkreigoimfk77aypv4tl73op3d5tjyodguu25yz7r3uu7nrf3yhy4nkay.ipfs.inbrowser.link^
 ||bafkreigpwvgffqdl5mrcna4sur6ttkfqdo6jz4qzkk6xly2lgxhrsxy62m.ipfs.inbrowser.link^
 ||bafkreigu7hhfqbav4omeddg375trw7hozkhf5ni5jwhmemr2eskbzrimtm.ipfs.inbrowser.link^
+||bafkreigxhpgb6nlue65lvgr4kuqki67smzded5aatan7wh7lxyf7yehb2e.ipfs.dweb.link^
 ||bafkreigyped3vujncylxpxgcic2qkilfqfhlxqeoluzc54eadce5xudzya.ipfs.inbrowser.link^
 ||bafkreih4p4qf7dgayopcomi7aqhj7ejuaufdz5x37hbifj3cxoejdtdagq.ipfs.dweb.link^
 ||bafkreihbvwtoqwbdrumzcx3onrbybyobhko6vp3w7v4vhwokeea324tbky.ipfs.dweb.link^
@@ -324707,6 +324697,8 @@
 ||bafkreihitaduxmdqk3n72qdzcqjuds2jbl3zahhib6kdp233tm35zkxl34.ipfs.dweb.link^
 ||bafkreihjymdqtitupcjqoqwalaxrure2durwnfimgn4t64u5wglgxugiea.ipfs.inbrowser.link^
 ||bafkreihkcrtjklg5bwvdjdfedig6knoclvrmcvx4cks7hutftm4qxma5ou.ipfs.inbrowser.link^
+||bafkreihmdhypsmoquydwxxl6takzwne63rldqiphkgcmtztfvpx3yzmfpq.ipfs.dweb.link^
+||bafkreihmlqx6t2sb4kdxhejalvt5izyz6wwuhljm6eqpnaptoxu3hjjcki.ipfs.dweb.link^
 ||baflex.com^
 ||baforandspacegoaldire.com^
 ||baforth.guru^
@@ -324725,6 +324717,7 @@
 ||bafybeiaodrjjso3zykdolzdh3w5yneolq5rp3d7jli5mey2fki762zt5oq.ipfs.inbrowser.link^
 ||bafybeiaou2cziurggbjjf22e3bvdywp4ihviscnrqwcm5zn6ppbmrittgq.ipfs.inbrowser.link^
 ||bafybeib2edqbugkcdrnu23wlwehojmu64xwwn4bgrteofkewzoprjppmfi.ipfs.inbrowser.link^
+||bafybeib7olhnqv2lch4gvnf2rrugcmylpg3yajw3bqtk5atmkx5ofl65ra.ipfs.inbrowser.link^
 ||bafybeibb3wv3ybyv4xiobvobpdrfiqd7bm3iecwrmw6gykseyv2c2esfga.ipfs.dweb.link^
 ||bafybeic4ybpbrififtqmz52nxjpqe7b4zf7qiyo26uea7ci3x3evanbmkm.ipfs.inbrowser.link^
 ||bafybeic6ujdeqtljqaa2wubcp77fhlyrzhonzoq73ot6o6nnfklwoys3yi.ipfs.dweb.link^
@@ -337581,7 +337574,6 @@
 ||bcc.rentals^
 ||bcc7f51a.org^
 ||bcc85cb4.org^
-||bcca26ac.17185.net^
 ||bccaldnutjgbdjumi.org^
 ||bccard.com.dom.ru^
 ||bccas.anniesattic.com^
@@ -404148,7 +404140,6 @@
 ||bmgaconsultants.com^
 ||bmgame.bet^
 ||bmgamydeacbgigwrb.org^
-||bmgb.zeabur.app^
 ||bmgdghhowbo.com^
 ||bmgebaeudereinigung.de^
 ||bmgfacil.net.br^
@@ -408143,6 +408134,7 @@
 ||boldmintz.shop^
 ||boldmwcellular.com^
 ||boldnessanime.xyz^
+||boldnews.in^
 ||boldnova.shop^
 ||boldoffice.info^
 ||boldospaceio.click^
@@ -418299,7 +418291,6 @@
 ||bradesco.suporte-cliente.digital^
 ||bradesco.suportebr.pro^
 ||bradesco.suportechatnetempresas.com^
-||bradesco.suportecontatoempresa.com^
 ||bradesco.suportecorporativonet.digital^
 ||bradesco.suportecorporativonet.info^
 ||bradesco.suportejapj.click^
@@ -424746,7 +424737,21 @@
 ||brt-ev.eu.cc^
 ||brt-ex.eu.cc^
 ||brt-ez.eu.cc^
+||brt-ga.eu.cc^
+||brt-gb.eu.cc^
+||brt-gc.eu.cc^
+||brt-ge.eu.cc^
+||brt-gh.eu.cc^
+||brt-gk.eu.cc^
+||brt-gl.eu.cc^
+||brt-gn.eu.cc^
 ||brt-gnt.top^
+||brt-gr.eu.cc^
+||brt-gs.eu.cc^
+||brt-gt.eu.cc^
+||brt-gv.eu.cc^
+||brt-gx.eu.cc^
+||brt-gz.eu.cc^
 ||brt-ha.eu.cc^
 ||brt-hb.eu.cc^
 ||brt-hg.eu.cc^
@@ -424762,6 +424767,8 @@
 ||brt-hw.eu.cc^
 ||brt-hx.eu.cc^
 ||brt-hz.eu.cc^
+||brt-isa.eu.cc^
+||brt-ise.eu.cc^
 ||brt-it.store^
 ||brt-it.top^
 ||brt-ix.eu.cc^
@@ -424822,7 +424829,6 @@
 ||brt-zp.cyou^
 ||brt-zr.eu.cc^
 ||brt-zt.eu.cc^
-||brt-zu.eu.cc^
 ||brt.delivery.us.cc^
 ||brt.eeodfr.click^
 ||brt.fines.us.cc^
@@ -428381,7 +428387,6 @@
 ||btvnotkpkigendrmm.org^
 ||btvnxklnhso.net^
 ||btvo.ru^
-||btvoice01.m-pages.com^
 ||btvoice35939-req59zs.gamma.site^
 ||btvoiceee.onepage.me^
 ||btvooimal.onepage.me^
@@ -533981,6 +533986,7 @@
 ||ch-zs-whatsappo.com^
 ||ch-zv-whatsappo.com^
 ||ch-zx-whatsappo.com^
+||ch.atomy.com^
 ||ch.bwaa147.icu^
 ||ch.bwaa163.icu^
 ||ch.bwaa307.icu^
@@ -549998,7 +550004,6 @@
 ||claro-gt.top^
 ||claro-hn.com^
 ||claro-ledovia.live^
-||claro-puntos.vip^
 ||claro-rendolux-es.com^
 ||claro-search.com^
 ||claro.fit^
@@ -552439,7 +552444,6 @@
 ||click.rollouki.com^
 ||click.scour.com^
 ||click.shmtransport.co^
-||click.shootproof.com^
 ||click.skyveraa.com^
 ||click.socialsecurityupdate.org^
 ||click.swiftpage.marketing^
@@ -575446,7 +575450,6 @@
 ||contact-timocom.com^
 ||contact-universe.com^
 ||contact-unlock-supporst-service.co^
-||contact-us-business-home-234587417956.mdbgo.io^
 ||contact-us.adp.ca^
 ||contact-webex.com^
 ||contact-xxx.nl^
@@ -605609,6 +605612,7 @@
 ||d1i90rzzzswqeg.cloudfront.net^
 ||d1iaiqo85pqiis.cloudfront.net^
 ||d1icb03h9nte03.cloudfront.net^
+||d1idn6hhi7wb27.cloudfront.net^
 ||d1ie3z.com^
 ||d1ieffz9zqrn09.cloudfront.net^
 ||d1if9r6p4kame4.cloudfront.net^
@@ -645686,7 +645690,6 @@
 ||dianfeng-yule.vip^
 ||dianganjixie.com^
 ||diangovco.net^
-||dianh.top^
 ||dianhanjiw.com^
 ||dianhualife.com^
 ||dianji126.com^
@@ -647644,7 +647647,6 @@
 ||diewerkself.ru^
 ||diewunie.top^
 ||diey.cbibie.site^
-||dieyw83levyc2.cloudfront.net^
 ||difbfuji.org^
 ||difbusonjdr.in^
 ||difdnqdponnarlryb.org^
@@ -663580,7 +663582,6 @@
 ||domappcheckomeg17.web.app^
 ||domappcheckomeg19.firebaseapp.com^
 ||domappcheckomeg19.web.app^
-||domappcheckomeg2.firebaseapp.com^
 ||domappcheckomeg20.web.app^
 ||domappcheckomeg21.web.app^
 ||domappcheckomeg23.firebaseapp.com^
@@ -685618,7 +685619,6 @@
 ||e4wfh96f.co^
 ||e4wholesalehq.shop^
 ||e4wxbrg5277.com^
-||e4xryd.top^
 ||e5.malaymoil.com^
 ||e5019.e2.akamaiedge.net^
 ||e50386fc45.com^
@@ -691117,7 +691117,6 @@
 ||eco-yacht.de^
 ||eco-zama.org^
 ||eco.blendxxx.com^
-||eco.sapo.pt^
 ||eco.taobao.com^
 ||eco.tgpsicologia.com.br^
 ||eco.useescuta.com^
@@ -713781,7 +713780,6 @@
 ||epic-games.info^
 ||epic-insights.com^
 ||epic-jack-casino.com^
-||epic-loadout.best^
 ||epic-lotemax-01.com^
 ||epic-manerix-lab.com^
 ||epic-matomo-prd-fxccc0gmebhpdjgh.z01.azurefd.net^
@@ -714501,7 +714499,6 @@
 ||eprime-annexe.com^
 ||eprime-facturation-client.com^
 ||eprime-index-acces.com^
-||eprime-index-suivi.com^
 ||eprime-network.com^
 ||eprime-remboursements.com^
 ||epris-warenkorb-tracking.cdb-tech.workers.dev^
@@ -721789,6 +721786,7 @@
 ||eu-rainbets-fr.com^
 ||eu-rainbets.com^
 ||eu-raptercasino.com^
+||eu-registre.pro^
 ||eu-reserved.shop^
 ||eu-revolut.com^
 ||eu-romsp-unifyconfig.vivoglobal.com^
@@ -736413,7 +736411,6 @@
 ||f7k2x.com^
 ||f7k83b.com^
 ||f7kcwr.fit^
-||f7m3v9k.cyou^
 ||f7mk6gv.cfd^
 ||f7n4w.com^
 ||f7play.com^
@@ -760147,7 +760144,6 @@
 ||finalx.info^
 ||finalyticsdata.com^
 ||finamzans.click^
-||finan-231-cer--jj8137638.replit.app^
 ||finan-cezenith.digital^
 ||finanace.shop^
 ||finanaera.shop^
@@ -770350,7 +770346,6 @@
 ||flshscyctqlkpmknn.org^
 ||flsinternationalonline.net^
 ||flsjgpqtrtzhn.site^
-||flskfnzjb.com^
 ||flsmidhtmaaggear.com^
 ||flsmklyi.com^
 ||flsnjflendwxxuqsi.org^
@@ -855971,7 +855966,6 @@
 ||greasw-lordfilm.ru^
 ||greasyawake.com^
 ||greasysquare.com^
-||great-autonomy-051806.framer.app^
 ||great-basic.com^
 ||great-beauty.org^
 ||great-bet365.com.cn^
@@ -874155,7 +874149,6 @@
 ||gw-1.xn--ehqx7tcnnope.com^
 ||gw-188betkr.com^
 ||gw-analytics.panasonic.com^
-||gw-appleatnotify-16x348.pages.dev^
 ||gw-appleatnotify-1tf7q6.pages.dev^
 ||gw-appleatnotify-j9fas3.pages.dev^
 ||gw-au-casino.com^
@@ -931998,7 +931991,6 @@
 ||icloud.la^
 ||icloud.ma^
 ||icloud.org.tr^
-||icloud.signin-web.com^
 ||icloud.signin.net.in^
 ||icloud.support^
 ||icloud.trienkhaiweb.com^
@@ -938921,6 +938913,7 @@
 ||ikap.online^
 ||ikapens.pakrt.id^
 ||ikaqg.com^
+||ikaria-culture.samos.gr^
 ||ikaria-lean-belly-juice-official-1.net.mydays.de^
 ||ikarisfs.in^
 ||ikarosalpha.xyz^
@@ -952062,6 +952055,7 @@
 ||infowarship.pages.dev^
 ||infowavedump.info^
 ||infoweb-whatsapp.com^
+||infowedmes.weebly.com^
 ||infowhatsapp-grubasian.dumb1.com^
 ||infowiedza.com^
 ||infowild.digital^
@@ -1111581,7 +1111575,6 @@
 ||login.microsoftonline.eenergy.dk^
 ||login.microsoftonline.hmvegn.ie^
 ||login.microsoftonlline.de^
-||login.mirakl.net^
 ||login.mirosoft-online.com^
 ||login.mmlaio.com^
 ||login.mobavenue.com^
@@ -1111771,7 +1111764,7 @@
 ||login99ok.com^
 ||loginaccount6.wixsite.com^
 ||loginaccountheree.start.page^
-||loginacnancymetzfridpprofileoidcauthorize0executione1sz3.weebly.com^
+||loginacnancymetzfridpprofileollcauthorizeexecutione2e4.weebly.com^
 ||loginacount.com^
 ||loginacstrasbourgfrdpprofileo0cauthorize1executione1e44.weebly.com^
 ||loginactivities.us^
@@ -1177920,6 +1177913,7 @@
 ||mastors.pw^
 ||mastplay.poker^
 ||mastprefixhandkerchief.com^
+||mastr.artworx.at^
 ||mastralakkot.live^
 ||mastrangeloemilillo.it^
 ||mastrasjawlike.com^
@@ -1188225,13 +1188219,13 @@
 ||maxis-d.web.id^
 ||maxis-dd.eu.cc^
 ||maxis-dd.shop^
+||maxis-es.one^
 ||maxis-h.biz.id^
 ||maxis-h.eu.cc^
 ||maxis-h.web.id^
 ||maxis-hostel.my^
 ||maxis-hot.eu.cc^
 ||maxis-hot.shop^
-||maxis-hot.web.id^
 ||maxis-i.one^
 ||maxis-i.shop^
 ||maxis-i.web.id^
@@ -1188254,7 +1188248,6 @@
 ||maxis-ms.web.id^
 ||maxis-my.help^
 ||maxis-my.ink^
-||maxis-my.web.id^
 ||maxis-one.my.id^
 ||maxis-one.web.id^
 ||maxis-org.biz.id^
@@ -1188279,6 +1188272,7 @@
 ||maxis-xs.web.id^
 ||maxis-xx.eu.cc^
 ||maxis-xx.shop^
+||maxis-yes.one^
 ||maxis.eu.cc^
 ||maxis.lat^
 ||maxis1.vip^
@@ -1241891,7 +1241885,6 @@
 ||moebelzone.com^
 ||moecoco.com^
 ||moedasslots.fun^
-||moedepl.weebly.com^
 ||moedgapers.com^
 ||moedllbahnlippe.shop^
 ||moedtorlian-soft.com^
@@ -1281338,7 +1281331,6 @@
 ||my.uxbridgegazette.co.uk^
 ||my.verisk.com^
 ||my.vescaraonline.com^
-||my.visme.co^
 ||my.volleybaldirect.nl^
 ||my.wellnessapotheke.com^
 ||my.weplaybasketball.bg^
@@ -1283570,7 +1283562,6 @@
 ||mydrimazza.store^
 ||mydripmoda.shop^
 ||mydrive-login.info^
-||mydrive.effem.com^
 ||mydriveledger.com^
 ||mydrivingdirections.co^
 ||mydrivingdirectionsxp.com^
@@ -1286698,6 +1286689,7 @@
 ||mypoweroffer.com^
 ||mypowers.top^
 ||myppes.com^
+||myppl-ppl-id.com^
 ||myppt.cc^
 ||mypralus.shop^
 ||mypravada.com^
@@ -1288500,7 +1288492,6 @@
 ||mytoyotas.com^
 ||mytoysde.com^
 ||mytoywagonshop.shop^
-||mytrack-mondialreplay.com^
 ||mytrack.bigalstexturingcalgary.ca^
 ||mytrackcdn.com^
 ||mytrackdhl-world.com^
@@ -1299957,6 +1299948,7 @@
 ||needlecrest.digital^
 ||needlejuicerecordshop.shop^
 ||needlejunkie.store^
+||needleloop.xyz^
 ||needleoiler.com^
 ||needlesamasser.com^
 ||needlesbennel.com^
@@ -1332865,13 +1332857,13 @@
 ||ntzxhm.info^
 ||nu-bet.com^
 ||nu-date.com^
+||nu-facilita.vercel.app^
 ||nu-finance-application.vercel.app^
 ||nu-googlet.com.cn^
 ||nu-ke-google.com.cn^
 ||nu-pogodi-lordfilme.ru^
 ||nu-pohody-lordfilm.ru^
 ||nu-stars.com^
-||nu-ten-51.vercel.app^
 ||nu-waycarwash.com^
 ||nu-whatsapp.com^
 ||nu.8uids.com^
@@ -1389566,7 +1389558,6 @@
 ||pagamento-94rkyda.gamma.site^
 ||pagamento-casino.com^
 ||pagamento-mlsr49.publish.render.ai^
-||pagamento.screzpagamentossellapagatfattura.shop^
 ||pagamento.seguro-mercadolivre.com^
 ||pagamentoappdas.sbs^
 ||pagamentoconfiavel.com.br^
@@ -1462472,7 +1462463,6 @@
 ||portal-data-hq.com^
 ||portal-debridge.xyz^
 ||portal-derive.sbs^
-||portal-descuentoparati.com^
 ||portal-descuentospostpagos.com^
 ||portal-desenrolabrasil.comercial.ws^
 ||portal-disisleri.org^
@@ -1464787,7 +1464777,6 @@
 ||postofffiiceco-za.ink^
 ||postoffice-co-za.web.app^
 ||postoffice-co.cc^
-||postoffice.adobe.com^
 ||postoffice.com.cn^
 ||postoffice.edge.nc0.co^
 ||postoffice.hoellers-buero.at^
@@ -1471265,7 +1471254,6 @@
 ||preview.fi-institutional.com.au^
 ||preview.geopriprava.ge^
 ||preview.giftonline.biz^
-||preview.mailerlite.io^
 ||preview.mainlineproclean.com^
 ||preview.manage.org-view.work^
 ||preview.marinesmarvel.com^
@@ -1472139,7 +1472127,6 @@
 ||prime-sav.com^
 ||prime-service-support.fr^
 ||prime-service.info^
-||prime-servideo.com^
 ||prime-show.fr^
 ||prime-slot-id.top^
 ||prime-slot.win^
@@ -1475115,6 +1475102,7 @@
 ||pro-cash.xyz^
 ||pro-casinova-can.space^
 ||pro-changelly.com^
+||pro-cnc-sp.com^
 ||pro-coinbase-com.codedesign.app^
 ||pro-coinbase.com^
 ||pro-collab.land^
@@ -1484291,7 +1484279,6 @@
 ||pub-395b3993e2cf425cb8f7153562cb7d9d.r2.dev^
 ||pub-39c5201b96dc4647931eeed6340b1ad8.r2.dev^
 ||pub-39d0819a71c54c7f94ab82c35a75b026.r2.dev^
-||pub-39d9a7d9077c4e42aaa920eef9dd56cb.r2.dev^
 ||pub-39eca629cc02445da2c884c54041a70f.r2.dev^
 ||pub-3a403cea1772457cb2a132754bdca5bb.r2.dev^
 ||pub-3a7b7ca4ea944c9180e188aad1408d36.r2.dev^
@@ -1484850,7 +1484837,6 @@
 ||pub-c9b0f70a392543c191ce170ae6ec0a29.r2.dev^
 ||pub-ca1f7c0d107c4fe5a4f42bfad0c9003a.r2.dev^
 ||pub-ca632b5436f14101ab1bed023c486457.r2.dev^
-||pub-ca8a3ace07094ee9967971c12a96a935.r2.dev^
 ||pub-cae4ded32a464f59879d1e8d6cc6dfbf.r2.dev^
 ||pub-casino-online.com^
 ||pub-casino-online.uk^
@@ -1525312,7 +1525298,6 @@
 ||reactivate-device.web.app^
 ||reactivate-domain.ittco.cl^
 ||reactivate-okta.com^
-||reactivation-caisse-regional.com^
 ||reactivation-compte.fr^
 ||reactivebetting.com^
 ||reactivefit.uk^
@@ -1588864,7 +1588849,6 @@
 ||sanjian1504.top^
 ||sanjiatuliao.com^
 ||sanjidianying-web.cc^
-||sanjinafshruli.23ek10.info^
 ||sanjinoa.com^
 ||sanjinshuli.0r7jy9.info^
 ||sanjitogel.com^
@@ -1592366,7 +1592350,6 @@
 ||sawer55pro.sbs^
 ||sawerbonus4.fun^
 ||sawermindx.click^
-||saweropiklumnutred.weebly.com^
 ||sawerslurebon.org^
 ||sawfish.hxd-lab.de^
 ||sawfish.loqbooq.app^
@@ -1602328,7 +1602311,6 @@
 ||secure.money.com^
 ||secure.motoryachtmargate.com^
 ||secure.mycalcas.com^
-||secure.na2.adobesign.com^
 ||secure.netaccess-management.net^
 ||secure.nikkol.co.jp^
 ||secure.nzlifecoaching.com^
@@ -1611892,7 +1611874,6 @@
 ||server-protectors.xyz^
 ||server-safe-protect.xyz^
 ||server-secure-auth.xyz^
-||server-security-page-2--barbnone.replit.app^
 ||server-security.xyz^
 ||server-server-whatsapp.com^
 ||server-side--tagging-eu-ei4yujjkja-ew.a.run.app^
@@ -1617740,7 +1617721,6 @@
 ||serviciovtransito.help^
 ||servicioweb-control.com^
 ||servicioysoluciones.iceiy.com^
-||serviciozcanje.club^
 ||servicioztransito.help^
 ||servico.pjconta.click^
 ||servicochavesmrx1.com^
@@ -1629887,7 +1629867,6 @@
 ||share-docs-flles.pro^
 ||share-document.blitz.cloud^
 ||share-download.com^
-||share-eu1.hsforms.com^
 ||share-file-online.com^
 ||share-files-onedrive.com^
 ||share-haixingsports.com^
@@ -1638631,7 +1638610,6 @@
 ||shouthiofroo.ai.in^
 ||shoutloud.de^
 ||shoutmixcasinos.com^
-||shoutout.wix.com^
 ||shoutouttomyex.icu^
 ||shoutuima.com^
 ||shoutwiki.club^
@@ -1699294,7 +1699272,6 @@
 ||sp11ct-kravix-biz8-selnor-morzan.pages.dev^
 ||sp11ct-marsik-biz8-holvek-zenlor.pages.dev^
 ||sp11ct-melsar-biz8-ronvek-ladrix.pages.dev^
-||sp11ct-morvek-biz8-seltra-quenix.pages.dev^
 ||sp11ct-polnix-biz8-zarsel-havrek.pages.dev^
 ||sp11ct-quarsik-biz8-drelon-maxvir.pages.dev^
 ||sp11ct-torzan-biz8-felkor-drunel.pages.dev^
@@ -1699309,7 +1699286,6 @@
 ||sp12ct-harsik-biz-voldek-pramel.pages.dev^
 ||sp12ct-kamdor-biz-fresik-harnel.pages.dev^
 ||sp12ct-kandor-biz-fravmek-lorsik.pages.dev^
-||sp12ct-kersik-biz-fondar-lomvek.pages.dev^
 ||sp12ct-korvek-biz-lamsor-fresnik.pages.dev^
 ||sp12ct-lavrek-biz-prandor-zelsok.pages.dev^
 ||sp12ct-lordik-biz-prandel-hensor.pages.dev^
@@ -1701630,7 +1701606,6 @@
 ||speciedecerp.com^
 ||speciesjewelry.com^
 ||speciesrestoration.com^
-||specific-encounter-773284.framer.app^
 ||specific-property.pro^
 ||specific-sample-orderline.vercel.app^
 ||specificact.com^
@@ -1759265,7 +1759240,6 @@
 ||sucursvpers.lat^
 ||sucurycloud.click^
 ||sucvent-outlet.com^
-||sucvirtualcol360-production.up.railway.app^
 ||sucwonvnsggxvtj.com^
 ||sucyy78e.de^
 ||suczjwsoelppw.site^
@@ -1767737,7 +1767711,6 @@
 ||survey.wootric.com^
 ||survey.xo.com^
 ||survey.zigpoll.com^
-||survey.zohopublic.eu^
 ||surveyacivebelfsbosch.org^
 ||surveyalgatety.click^
 ||surveyanalytics.com^
@@ -1778646,7 +1778619,6 @@
 ||t.y6no3j288wblwiub7.cyou^
 ||t.y8.com^
 ||t.yalebulldogs.com^
-||t.yesware.com^
 ||t.yogabars.in^
 ||t.yourcaraccidentcheck.com^
 ||t.yourframework.com^
@@ -1846966,7 +1846938,6 @@
 ||tqofyl.com^
 ||tqoivige.shop^
 ||tqoktissnsrqqf.com^
-||tqonx5.info^
 ||tqoskrbvizr.info^
 ||tqowcnsqmuvanbtgfpoy.com^
 ||tqowomktgvbdtrlpg.org^
@@ -1859524,7 +1859495,6 @@
 ||transvestitesod.info^
 ||transvia.fr^
 ||transwebconnect.com^
-||transweool24.shop^
 ||transylvania-hotel-lordfilm.top^
 ||transylvaniadelish.com^
 ||transzw.xyz^
@@ -1866290,7 +1866260,6 @@
 ||trossstro.sbs^
 ||trosthelfer.de^
 ||trosti.com.ua^
-||trostwalletext.wixstudio.com^
 ||trostwege.com^
 ||trosvi.top^
 ||trosxnbvt.sbs^
@@ -1882125,7 +1882094,6 @@
 ||u23i.top^
 ||u23oddsbet.com^
 ||u23x.top^
-||u2405942.ct.sendgrid.net^
 ||u24148341.ct.sendgrid.net^
 ||u2419.cn^
 ||u247.pro^
@@ -1904230,7 +1904198,6 @@
 ||url.ba^
 ||url.dev^
 ||url.drvceo.com^
-||url.emailprotection.link^
 ||url.fti.or.th^
 ||url.gratis^
 ||url.gsb.gov.zm^
@@ -1915596,7 +1915563,6 @@
 ||valassis.com^
 ||valassisdigital.com^
 ||valassisdigital.io^
-||valationbr.vercel.app^
 ||valay.net^
 ||valbeau.com^
 ||valbeneti.com^
@@ -1932396,6 +1932362,7 @@
 ||vertisiner.store^
 ||vertismedia.co.uk^
 ||vertisystem.info^
+||vertiv-command-center.pages.dev^
 ||vertivon.store^
 ||vertixbets.com^
 ||vertixtech.net^
@@ -1979170,6 +1979137,7 @@
 ||webmail-telkomsa-net.weebly.com^
 ||webmail-temp.com^
 ||webmail-update.biz^
+||webmail-venturecomm-net.weebly.com^
 ||webmail-verif9bba5c3b83643f1ac6ac50ff522c8f8fea3374592b6aeb301e.dragonrecraetion.com^
 ||webmail-westnet.weebly.com^
 ||webmail-whatsapp.com^
@@ -2032222,7 +2032190,6 @@
 ||xefgue.softsurroundingsoutlet.com^
 ||xefhktqktlwar.space^
 ||xefhyfxdjk.org^
-||xefinity.weebly.com^
 ||xefmobrrsvujamcaf.com^
 ||xefnwnudmthyevfcc.org^
 ||xefpoummefridevvg.org^
@@ -2041352,7 +2041319,6 @@
 ||xn--metamas-bhb.io^
 ||xn--metamask-nh9mg735c.com^
 ||xn--metodoavanado-rgb.store^
-||xn--metropolia-tilinpivitys-c8b.weebly.com^
 ||xn--mgbacfy5c4e.com^
 ||xn--mgbajrkn.com^
 ||xn--mgbdabne0affr4pajsu.com^

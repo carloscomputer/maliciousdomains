@@ -1,14 +1,4 @@
-# CyberPlusSecurity DNS Blockliste (Pi-hole HOSTS) – Stand: 2026-12-01 12:17:01
-0.0.0.0 svoenxefqp.info
-0.0.0.0 svoglrisar.store
-0.0.0.0 svohbbstmwlnaquux.org
-0.0.0.0 svohoxwa.info
-0.0.0.0 svoi-dating.love
-0.0.0.0 svoi-lordfilm.art
-0.0.0.0 svoimi-rukamy.com
-0.0.0.0 svojaljekarna.hr
-0.0.0.0 svokrg.biz
-0.0.0.0 svoloch.club
+# CyberPlusSecurity DNS Blockliste (Pi-hole HOSTS) – Stand: 2026-12-01 14:25:53
 0.0.0.0 svolochi-film-lordfilm.ru
 0.0.0.0 svolotatrubox.net
 0.0.0.0 svonokr-lordfilm.ru
@@ -9152,7 +9142,6 @@
 0.0.0.0 t.y6no3j288wblwiub7.cyou
 0.0.0.0 t.y8.com
 0.0.0.0 t.yalebulldogs.com
-0.0.0.0 t.yesware.com
 0.0.0.0 t.yogabars.in
 0.0.0.0 t.yourcaraccidentcheck.com
 0.0.0.0 t.yourframework.com
@@ -77472,7 +77461,6 @@
 0.0.0.0 tqofyl.com
 0.0.0.0 tqoivige.shop
 0.0.0.0 tqoktissnsrqqf.com
-0.0.0.0 tqonx5.info
 0.0.0.0 tqoskrbvizr.info
 0.0.0.0 tqowcnsqmuvanbtgfpoy.com
 0.0.0.0 tqowomktgvbdtrlpg.org
@@ -90030,7 +90018,6 @@
 0.0.0.0 transvestitesod.info
 0.0.0.0 transvia.fr
 0.0.0.0 transwebconnect.com
-0.0.0.0 transweool24.shop
 0.0.0.0 transylvania-hotel-lordfilm.top
 0.0.0.0 transylvaniadelish.com
 0.0.0.0 transzw.xyz
@@ -96796,7 +96783,6 @@
 0.0.0.0 trossstro.sbs
 0.0.0.0 trosthelfer.de
 0.0.0.0 trosti.com.ua
-0.0.0.0 trostwalletext.wixstudio.com
 0.0.0.0 trostwege.com
 0.0.0.0 trosvi.top
 0.0.0.0 trosxnbvt.sbs
@@ -112631,7 +112617,6 @@
 0.0.0.0 u23i.top
 0.0.0.0 u23oddsbet.com
 0.0.0.0 u23x.top
-0.0.0.0 u2405942.ct.sendgrid.net
 0.0.0.0 u24148341.ct.sendgrid.net
 0.0.0.0 u2419.cn
 0.0.0.0 u247.pro
@@ -134736,7 +134721,6 @@
 0.0.0.0 url.ba
 0.0.0.0 url.dev
 0.0.0.0 url.drvceo.com
-0.0.0.0 url.emailprotection.link
 0.0.0.0 url.fti.or.th
 0.0.0.0 url.gratis
 0.0.0.0 url.gsb.gov.zm
@@ -146102,7 +146086,6 @@
 0.0.0.0 valassis.com
 0.0.0.0 valassisdigital.com
 0.0.0.0 valassisdigital.io
-0.0.0.0 valationbr.vercel.app
 0.0.0.0 valay.net
 0.0.0.0 valbeau.com
 0.0.0.0 valbeneti.com
@@ -162902,6 +162885,7 @@
 0.0.0.0 vertisiner.store
 0.0.0.0 vertismedia.co.uk
 0.0.0.0 vertisystem.info
+0.0.0.0 vertiv-command-center.pages.dev
 0.0.0.0 vertivon.store
 0.0.0.0 vertixbets.com
 0.0.0.0 vertixtech.net
@@ -209676,6 +209660,7 @@
 0.0.0.0 webmail-telkomsa-net.weebly.com
 0.0.0.0 webmail-temp.com
 0.0.0.0 webmail-update.biz
+0.0.0.0 webmail-venturecomm-net.weebly.com
 0.0.0.0 webmail-verif9bba5c3b83643f1ac6ac50ff522c8f8fea3374592b6aeb301e.dragonrecraetion.com
 0.0.0.0 webmail-westnet.weebly.com
 0.0.0.0 webmail-whatsapp.com
@@ -262728,7 +262713,6 @@
 0.0.0.0 xefgue.softsurroundingsoutlet.com
 0.0.0.0 xefhktqktlwar.space
 0.0.0.0 xefhyfxdjk.org
-0.0.0.0 xefinity.weebly.com
 0.0.0.0 xefmobrrsvujamcaf.com
 0.0.0.0 xefnwnudmthyevfcc.org
 0.0.0.0 xefpoummefridevvg.org
@@ -271858,7 +271842,6 @@
 0.0.0.0 xn--metamas-bhb.io
 0.0.0.0 xn--metamask-nh9mg735c.com
 0.0.0.0 xn--metodoavanado-rgb.store
-0.0.0.0 xn--metropolia-tilinpivitys-c8b.weebly.com
 0.0.0.0 xn--mgbacfy5c4e.com
 0.0.0.0 xn--mgbajrkn.com
 0.0.0.0 xn--mgbdabne0affr4pajsu.com
