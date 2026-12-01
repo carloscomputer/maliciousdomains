@@ -1,4 +1,4 @@
-# CyberPlusSecurity DNS Blockliste (Pi-hole HOSTS) – Stand: 2026-12-01 11:52:42
+# CyberPlusSecurity DNS Blockliste (Pi-hole HOSTS) – Stand: 2026-12-01 12:17:01
 0.0.0.0 0--0-0-0apache-metric-ejemplo.supertms.com
 0.0.0.0 0--4.com
 0.0.0.0 0--d.com
@@ -1110100,7 +1110100,6 @@
 0.0.0.0 log.tagcade.com
 0.0.0.0 log.taggstar.com
 0.0.0.0 log.tagtic.cn
-0.0.0.0 log.tailscale.com
 0.0.0.0 log.tailscale.com.arjs.net
 0.0.0.0 log.tailscale.com.holics.at
 0.0.0.0 log.tailscale.com.homeonair.net
@@ -1769493,3 +1769492,4 @@
 0.0.0.0 svod-office.ru
 0.0.0.0 svod.one
 0.0.0.0 svodish-s-uma-film-lordfilm.ru
+0.0.0.0 svoenimhmwp.biz

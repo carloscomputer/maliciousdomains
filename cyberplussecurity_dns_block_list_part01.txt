@@ -1,4 +1,4 @@
-! CyberPlusSecurity DNS Blockliste (AdGuard) – Stand: 2026-12-01 11:52:42
+! CyberPlusSecurity DNS Blockliste (AdGuard) – Stand: 2026-12-01 12:17:01
 ||0--0-0-0apache-metric-ejemplo.supertms.com^
 ||0--4.com^
 ||0--d.com^
@@ -1110100,7 +1110100,6 @@
 ||log.tagcade.com^
 ||log.taggstar.com^
 ||log.tagtic.cn^
-||log.tailscale.com^
 ||log.tailscale.com.arjs.net^
 ||log.tailscale.com.holics.at^
 ||log.tailscale.com.homeonair.net^
@@ -1783048,7 +1783047,6 @@
 ||tailscale-platform.pro^
 ||tailscale-relay.com^
 ||tailscale-secure.digital^
-||tailscale.com^
 ||tailscale.fr^
 ||tailscalealternative.com^
 ||tailscalealternatives.com^

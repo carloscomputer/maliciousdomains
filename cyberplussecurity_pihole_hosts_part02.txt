@@ -1,5 +1,4 @@
-# CyberPlusSecurity DNS Blockliste (Pi-hole HOSTS) – Stand: 2026-12-01 11:52:42
-0.0.0.0 svoenimhmwp.biz
+# CyberPlusSecurity DNS Blockliste (Pi-hole HOSTS) – Stand: 2026-12-01 12:17:01
 0.0.0.0 svoenxefqp.info
 0.0.0.0 svoglrisar.store
 0.0.0.0 svohbbstmwlnaquux.org
@@ -13554,7 +13553,6 @@
 0.0.0.0 tailscale-platform.pro
 0.0.0.0 tailscale-relay.com
 0.0.0.0 tailscale-secure.digital
-0.0.0.0 tailscale.com
 0.0.0.0 tailscale.fr
 0.0.0.0 tailscalealternative.com
 0.0.0.0 tailscalealternatives.com
