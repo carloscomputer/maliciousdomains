@@ -1,4 +1,40 @@
-# CyberPlusSecurity DNS Blockliste (Pi-hole HOSTS) – Stand: 2026-12-10 10:25:38
+# CyberPlusSecurity DNS Blockliste (Pi-hole HOSTS) – Stand: 2026-12-10 13:14:53
+0.0.0.0 ufncvw.info
+0.0.0.0 ufnfkklmwtuv.space
+0.0.0.0 ufnfrrubboarosmat.org
+0.0.0.0 ufnigypxq.info
+0.0.0.0 ufnkti.belleetbio.com
+0.0.0.0 ufnmjsvwotjeiswly.org
+0.0.0.0 ufnmrfiqivwpecorf.org
+0.0.0.0 ufnpjhntljgqoemmu.org
+0.0.0.0 ufnptlihjg.biz
+0.0.0.0 ufntczcids.biz
+0.0.0.0 ufntpboixtvsjvohc.org
+0.0.0.0 ufnuslrijpioclfdv.org
+0.0.0.0 ufnvlmiv.info
+0.0.0.0 ufnwa.com
+0.0.0.0 ufnxqdxxaixsfjcee.org
+0.0.0.0 ufnzsv.electrolider.com
+0.0.0.0 ufo-okx.com.cn
+0.0.0.0 ufo-rogaland.com
+0.0.0.0 ufo-slot.online
+0.0.0.0 ufo-whats-app.com.cn
+0.0.0.0 ufo168.asia
+0.0.0.0 ufo189.net
+0.0.0.0 ufo3721.com
+0.0.0.0 ufo4dvip.xyz
+0.0.0.0 ufo77.shop
+0.0.0.0 ufo777a.com
+0.0.0.0 ufo777gacor.asia
+0.0.0.0 ufo777gas.com
+0.0.0.0 ufo777link.com
+0.0.0.0 ufo777paten.com
+0.0.0.0 ufo777qq.com
+0.0.0.0 ufo777slot.xyz
+0.0.0.0 ufo79-win.org
+0.0.0.0 ufo9-casino-au.com
+0.0.0.0 ufo9-casino-au.online
+0.0.0.0 ufo9-casino-official-au.com
 0.0.0.0 ufo9-casino-online-au.com
 0.0.0.0 ufo9-casino.best
 0.0.0.0 ufo9-casino.top
@@ -6864,6 +6900,7 @@
 0.0.0.0 uncut-gems-lordfilm.sbs
 0.0.0.0 uncut-market.com
 0.0.0.0 uncut99.casino
+0.0.0.0 uncvexomgwrqn.space
 0.0.0.0 uncx-network.net
 0.0.0.0 uncxggzlzlrww.website
 0.0.0.0 uncxnetwork.com
@@ -20394,6 +20431,7 @@
 0.0.0.0 uvmncmjwh.info
 0.0.0.0 uvmnu.fitmycar.com.au
 0.0.0.0 uvmtmhcxqdcf.space
+0.0.0.0 uvmyjhquxbcrf.online
 0.0.0.0 uvncyfqzsms.org
 0.0.0.0 uvnfhfxirflbd.site
 0.0.0.0 uvngzr.yaku-job.com
@@ -113363,6 +113401,7 @@
 0.0.0.0 woozierdef.ink
 0.0.0.0 woozilyotalgictheir.cyou
 0.0.0.0 woozyowned.today
+0.0.0.0 woozypickers.cyou
 0.0.0.0 woozysare.cyou
 0.0.0.0 wopa.casino
 0.0.0.0 wopackage.com
@@ -169764,6 +169803,7 @@
 0.0.0.0 yxmwmanx.xyz
 0.0.0.0 yxmzcfm.com
 0.0.0.0 yxnbksrsqhue.xyz
+0.0.0.0 yxncysmbikazm.space
 0.0.0.0 yxndhimyfimtpualq.org
 0.0.0.0 yxnhfyuicc.com
 0.0.0.0 yxnkioshanpgctiif.org

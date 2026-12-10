@@ -1,4 +1,4 @@
-! CyberPlusSecurity DNS Blockliste (AdGuard) – Stand: 2026-12-10 10:25:38
+! CyberPlusSecurity DNS Blockliste (AdGuard) – Stand: 2026-12-10 13:14:53
 ||0--0-0-0apache-metric-ejemplo.supertms.com^
 ||0--4.com^
 ||0--d.com^
@@ -203988,6 +203988,7 @@
 ||acedlno.life^
 ||acedojx.life^
 ||acedqap.life^
+||acedythereby.cfd^
 ||aceefto.life^
 ||aceelectricalny.com^
 ||aceeqhx.life^
@@ -224633,6 +224634,7 @@
 ||afonya-lordfilm.top^
 ||afonya-serial-lordfilm.ru^
 ||afoodmap.com^
+||afootuc.com^
 ||afootwitword.com^
 ||afora.ru^
 ||aforaya.shop^
@@ -297933,6 +297935,7 @@
 ||aukcja536.shop^
 ||aukcja55.shop^
 ||aukeyfinddeals.shop^
+||aukfdvlzjemhv.site^
 ||aukfrance.fr^
 ||aukgiecbioahe.website^
 ||aukgriffon.click^
@@ -412592,6 +412595,7 @@
 ||bsigxzskaybsw.website^
 ||bsihkydfcx.com^
 ||bsiiptkhnpsnbemywipt.com^
+||bsiirbgofsdic.website^
 ||bsikhcggli.org^
 ||bsiklet-tamircisi.cfd^
 ||bsinokrbja.net^
@@ -558661,6 +558665,7 @@
 ||copalitezena.click^
 ||copalmsbeno.shop^
 ||copalresearch.biz^
+||copalsinolith.cfd^
 ||copamu.com^
 ||copangiftshop.com^
 ||copapeligrosports.com^
@@ -564650,6 +564655,7 @@
 ||cpqht.com^
 ||cpqic.charleskeith.com^
 ||cpqnyvukc.org^
+||cpqtwtzyddmlp.space^
 ||cpqunnyws.info^
 ||cpqxevommofhnk.com^
 ||cpr5y.com^
@@ -624064,6 +624070,7 @@
 ||dimplecolorstudio.shop^
 ||dimpled-plan.com^
 ||dimpledoodles.com^
+||dimpledplato.cyou^
 ||dimplescollection.shop^
 ||dimplestyleco.shop^
 ||dimpot.com^
@@ -661913,6 +661920,7 @@
 ||easystat.de^
 ||easysteamgame.com^
 ||easystepsdiytab.com^
+||easystone.pro^
 ||easystudio.shop^
 ||easystudyabroad.in^
 ||easystudytr.net^
@@ -687080,6 +687088,7 @@
 ||erefirocogjnh.space^
 ||erefmewefjw.org^
 ||erefundfast.com^
+||eregaxaqtpukt.website^
 ||erehenqvwqdw.com^
 ||erehuwsylakjxjuxp.org^
 ||erek16.club^
@@ -732803,6 +732812,7 @@
 ||fkqbincvlhjlabohy.org^
 ||fkqbizc.net^
 ||fkqfsenwhfhge.online^
+||fkqgtiebqzxaf.website^
 ||fkqilrzo.xyz^
 ||fkqklnhkzmkmz.site^
 ||fkqluj.biz^
@@ -789843,6 +789853,7 @@
 ||gkhrjlvjscfqi.online^
 ||gkhthyiedeaoifmno.org^
 ||gkhuteouyyuobixunoo.com^
+||gkhvwn.com^
 ||gkhvyigbvwi.info^
 ||gkhvyzhlexl.info^
 ||gkhyjcvq.info^
@@ -834323,6 +834334,7 @@
 ||gxkwyy.info^
 ||gxkyk.com^
 ||gxkyugbbyctqme.net^
+||gxl51cyzrzm99p1lx7om1pzvknt.rest^
 ||gxlara-btc-v442-official.com^
 ||gxlcb.com^
 ||gxlcunopdmrppjaqx.org^
@@ -840510,6 +840522,7 @@
 ||happydigital.win^
 ||happydogdirect.shop^
 ||happydombet.net^
+||happydonut.org^
 ||happydragonchinesebistro.com^
 ||happydreamadventure.com^
 ||happyduckslots.com^
@@ -894011,6 +894024,7 @@
 ||ik-fr-google.com.cn^
 ||ik-v60jh3j.com^
 ||ik-whatsapp.com^
+||ik21tzubppt1q15gcnhyw.cfd^
 ||ik5m.info^
 ||ik6.casino^
 ||ik6k.com^
@@ -1003566,6 +1003580,7 @@
 ||krill.spoonrage.com^
 ||krill.swiss-uke.ch^
 ||krillecasinos.online^
+||krillsguna.com^
 ||krilya-svobodi-lordfilm.cfd^
 ||krimhilde-2.cfd^
 ||krimiinal-lordfilm.ru^
@@ -1031634,6 +1031649,7 @@
 ||leverledger.xyz^
 ||leverlinear.com^
 ||leveropacous.com^
+||leverscurtaxe.com^
 ||leverstakemere.com^
 ||leverti.shop^
 ||leverup-dex.com^
@@ -1235164,6 +1235180,7 @@
 ||nfhkpcckw.org^
 ||nfhtvhbsaiwwamiui.com^
 ||nfhvxhefuevwh.website^
+||nfhyeymoglzqx.online^
 ||nfhzgaorutyel.online^
 ||nfigcif.com^
 ||nfihz.belliwelli.com^
@@ -1243817,6 +1243834,7 @@
 ||noccdemwoxxt.space^
 ||nocchigoods.shop^
 ||nocdncnjaujhd.site^
+||nocencealima.com^
 ||nocensor.work^
 ||nocensura.com^
 ||noch-duraka-lordfilm.cfd^
@@ -1263467,6 +1263485,7 @@
 ||ocjbbuqrytuvojmps.com^
 ||ocjfmzafydzky.site^
 ||ocjgu.vivobarefoot.com^
+||ocjhqsbhoyuht.website^
 ||ocjhte.estoque.com.br^
 ||ocjlqmaycfuocekba.org^
 ||ocjoftgcacu.in^
@@ -1263908,6 +1263927,7 @@
 ||ocwwqgwnudk.com^
 ||ocwyffjv.org^
 ||ocx.umeng.com^
+||ocxahnpfnthdg.space^
 ||ocxbhdjvvgwtaj.com^
 ||ocxjgzakyw.com^
 ||ocxlihabtozf.com^
@@ -1300921,6 +1300941,7 @@
 ||outgrewsora.click^
 ||outgrewunscaly.click^
 ||outgrowing-ag.org^
+||outgunsbraccio.com^
 ||outh-x.com^
 ||outheelrelict.com^
 ||outhitharbor.com^
@@ -1338684,6 +1338705,7 @@
 ||pillsofecho.com^
 ||pillsonlineservices.com^
 ||pillspass.com^
+||pillspostbag.click^
 ||pillsshop.live^
 ||pillulesiering.com^
 ||pilluvideot.com^
@@ -1380191,6 +1380213,7 @@
 ||positive-whatsapp.com.cn^
 ||positive.com.pt^
 ||positiveaboutms.com^
+||positiveankle.com^
 ||positivebrook.com^
 ||positivecello.com^
 ||positiveconnectionstotheworld.com^
@@ -1416192,6 +1416215,7 @@
 ||qsx.casino^
 ||qsxegeamokb.org^
 ||qsxlodlu.com^
+||qsxmlczgojkfr.space^
 ||qsxmydmvcwifwxkvb.org^
 ||qsxysklnkw.org^
 ||qsy0k3m.garden^
@@ -1437969,6 +1437993,7 @@
 ||reaveryreplan.com^
 ||reavesforclerk.com^
 ||reavo-office.com^
+||reavowsecoslocule.cyou^
 ||reavowvrilled.cyou^
 ||reawaitinsoleapodan.cyou^
 ||reawxqjqhaonrxokk.org^
@@ -1467400,6 +1467425,7 @@
 ||roihunter.com^
 ||roikingdom.com^
 ||roikxmhobvndnsccl.com^
+||roilayensttruish.cyou^
 ||roilcfw.xyz^
 ||roildauted.qpon^
 ||roiledmoats.com^
@@ -1550750,6 +1550776,7 @@
 ||sjslbithvrocovuhs.org^
 ||sjsmartcontent.org^
 ||sjsmartcontent.ru^
+||sjsnodlpuqmta.online^
 ||sjsqelfptlcomsltn.org^
 ||sjssecuritysolution.live^
 ||sjsslimexbmkwccej.org^
@@ -1566951,6 +1566978,7 @@
 ||smashedsailytuscan.cyou^
 ||smashedvinyl.com^
 ||smashhcasino.com^
+||smashing64.com^
 ||smashingcasino-review.com^
 ||smashingcasino.com^
 ||smashingmods.fandom.com^
@@ -1580322,6 +1580350,7 @@
 ||solidasecurovia.digital^
 ||solidasecurovia.live^
 ||solidaura.mobi^
+||solidbead.biz^
 ||solidbet777.co^
 ||solidbitshop.com^
 ||solidblackjack.com^
@@ -1613291,6 +1613320,7 @@
 ||srqxx.com^
 ||srrdb.com^
 ||srrealestate.techzonecam.com^
+||srrierbhjvmjw.online^
 ||srrkfw.laurastar.ru^
 ||srrledger.com^
 ||srrleyz.com^
@@ -1649003,6 +1649033,7 @@
 ||stokedge.shop^
 ||stokedhouse.shop^
 ||stokedhub.shop^
+||stokedroster.cfd^
 ||stokedshop.shop^
 ||stokercashel.com^
 ||stokes.ie^
@@ -1683711,6 +1683742,7 @@
 ||tbyh5.com^
 ||tbyh7.com^
 ||tbyh9.com^
+||tbykstxvosvcg.space^
 ||tbylvshqxfp.net^
 ||tbyrdolgkcicpajek.org^
 ||tbyt.club^
@@ -1692632,6 +1692664,7 @@
 ||telugunocence.click^
 ||telugupalakkad.com^
 ||telugustories99.com^
+||teluguunoily.cfd^
 ||teluguwhatsappstatus.com^
 ||telujnt777.xyz^
 ||teluk16.info^
@@ -1782268,6 +1782301,7 @@
 ||uncut-gems-lordfilm.sbs^
 ||uncut-market.com^
 ||uncut99.casino^
+||uncvexomgwrqn.space^
 ||uncx-network.net^
 ||uncxggzlzlrww.website^
 ||uncxnetwork.com^
@@ -1795798,6 +1795832,7 @@
 ||uvmncmjwh.info^
 ||uvmnu.fitmycar.com.au^
 ||uvmtmhcxqdcf.space^
+||uvmyjhquxbcrf.online^
 ||uvncyfqzsms.org^
 ||uvnfhfxirflbd.site^
 ||uvngzr.yaku-job.com^
@@ -1888767,6 +1888802,7 @@
 ||woozierdef.ink^
 ||woozilyotalgictheir.cyou^
 ||woozyowned.today^
+||woozypickers.cyou^
 ||woozysare.cyou^
 ||wopa.casino^
 ||wopackage.com^
@@ -1945168,6 +1945204,7 @@
 ||yxmwmanx.xyz^
 ||yxmzcfm.com^
 ||yxnbksrsqhue.xyz^
+||yxncysmbikazm.space^
 ||yxndhimyfimtpualq.org^
 ||yxnhfyuicc.com^
 ||yxnkioshanpgctiif.org^

@@ -1,4 +1,4 @@
-# CyberPlusSecurity DNS Blockliste (Pi-hole HOSTS) – Stand: 2026-12-10 10:25:38
+# CyberPlusSecurity DNS Blockliste (Pi-hole HOSTS) – Stand: 2026-12-10 13:14:53
 0.0.0.0 0--0-0-0apache-metric-ejemplo.supertms.com
 0.0.0.0 0--4.com
 0.0.0.0 0--d.com
@@ -203988,6 +203988,7 @@
 0.0.0.0 acedlno.life
 0.0.0.0 acedojx.life
 0.0.0.0 acedqap.life
+0.0.0.0 acedythereby.cfd
 0.0.0.0 aceefto.life
 0.0.0.0 aceelectricalny.com
 0.0.0.0 aceeqhx.life
@@ -224633,6 +224634,7 @@
 0.0.0.0 afonya-lordfilm.top
 0.0.0.0 afonya-serial-lordfilm.ru
 0.0.0.0 afoodmap.com
+0.0.0.0 afootuc.com
 0.0.0.0 afootwitword.com
 0.0.0.0 afora.ru
 0.0.0.0 aforaya.shop
@@ -297933,6 +297935,7 @@
 0.0.0.0 aukcja536.shop
 0.0.0.0 aukcja55.shop
 0.0.0.0 aukeyfinddeals.shop
+0.0.0.0 aukfdvlzjemhv.site
 0.0.0.0 aukfrance.fr
 0.0.0.0 aukgiecbioahe.website
 0.0.0.0 aukgriffon.click
@@ -412592,6 +412595,7 @@
 0.0.0.0 bsigxzskaybsw.website
 0.0.0.0 bsihkydfcx.com
 0.0.0.0 bsiiptkhnpsnbemywipt.com
+0.0.0.0 bsiirbgofsdic.website
 0.0.0.0 bsikhcggli.org
 0.0.0.0 bsiklet-tamircisi.cfd
 0.0.0.0 bsinokrbja.net
@@ -558661,6 +558665,7 @@
 0.0.0.0 copalitezena.click
 0.0.0.0 copalmsbeno.shop
 0.0.0.0 copalresearch.biz
+0.0.0.0 copalsinolith.cfd
 0.0.0.0 copamu.com
 0.0.0.0 copangiftshop.com
 0.0.0.0 copapeligrosports.com
@@ -564650,6 +564655,7 @@
 0.0.0.0 cpqht.com
 0.0.0.0 cpqic.charleskeith.com
 0.0.0.0 cpqnyvukc.org
+0.0.0.0 cpqtwtzyddmlp.space
 0.0.0.0 cpqunnyws.info
 0.0.0.0 cpqxevommofhnk.com
 0.0.0.0 cpr5y.com
@@ -624064,6 +624070,7 @@
 0.0.0.0 dimplecolorstudio.shop
 0.0.0.0 dimpled-plan.com
 0.0.0.0 dimpledoodles.com
+0.0.0.0 dimpledplato.cyou
 0.0.0.0 dimplescollection.shop
 0.0.0.0 dimplestyleco.shop
 0.0.0.0 dimpot.com
@@ -661913,6 +661920,7 @@
 0.0.0.0 easystat.de
 0.0.0.0 easysteamgame.com
 0.0.0.0 easystepsdiytab.com
+0.0.0.0 easystone.pro
 0.0.0.0 easystudio.shop
 0.0.0.0 easystudyabroad.in
 0.0.0.0 easystudytr.net
@@ -687080,6 +687088,7 @@
 0.0.0.0 erefirocogjnh.space
 0.0.0.0 erefmewefjw.org
 0.0.0.0 erefundfast.com
+0.0.0.0 eregaxaqtpukt.website
 0.0.0.0 erehenqvwqdw.com
 0.0.0.0 erehuwsylakjxjuxp.org
 0.0.0.0 erek16.club
@@ -732803,6 +732812,7 @@
 0.0.0.0 fkqbincvlhjlabohy.org
 0.0.0.0 fkqbizc.net
 0.0.0.0 fkqfsenwhfhge.online
+0.0.0.0 fkqgtiebqzxaf.website
 0.0.0.0 fkqilrzo.xyz
 0.0.0.0 fkqklnhkzmkmz.site
 0.0.0.0 fkqluj.biz
@@ -789843,6 +789853,7 @@
 0.0.0.0 gkhrjlvjscfqi.online
 0.0.0.0 gkhthyiedeaoifmno.org
 0.0.0.0 gkhuteouyyuobixunoo.com
+0.0.0.0 gkhvwn.com
 0.0.0.0 gkhvyigbvwi.info
 0.0.0.0 gkhvyzhlexl.info
 0.0.0.0 gkhyjcvq.info
@@ -834323,6 +834334,7 @@
 0.0.0.0 gxkwyy.info
 0.0.0.0 gxkyk.com
 0.0.0.0 gxkyugbbyctqme.net
+0.0.0.0 gxl51cyzrzm99p1lx7om1pzvknt.rest
 0.0.0.0 gxlara-btc-v442-official.com
 0.0.0.0 gxlcb.com
 0.0.0.0 gxlcunopdmrppjaqx.org
@@ -840510,6 +840522,7 @@
 0.0.0.0 happydigital.win
 0.0.0.0 happydogdirect.shop
 0.0.0.0 happydombet.net
+0.0.0.0 happydonut.org
 0.0.0.0 happydragonchinesebistro.com
 0.0.0.0 happydreamadventure.com
 0.0.0.0 happyduckslots.com
@@ -894011,6 +894024,7 @@
 0.0.0.0 ik-fr-google.com.cn
 0.0.0.0 ik-v60jh3j.com
 0.0.0.0 ik-whatsapp.com
+0.0.0.0 ik21tzubppt1q15gcnhyw.cfd
 0.0.0.0 ik5m.info
 0.0.0.0 ik6.casino
 0.0.0.0 ik6k.com
@@ -1003566,6 +1003580,7 @@
 0.0.0.0 krill.spoonrage.com
 0.0.0.0 krill.swiss-uke.ch
 0.0.0.0 krillecasinos.online
+0.0.0.0 krillsguna.com
 0.0.0.0 krilya-svobodi-lordfilm.cfd
 0.0.0.0 krimhilde-2.cfd
 0.0.0.0 krimiinal-lordfilm.ru
@@ -1031634,6 +1031649,7 @@
 0.0.0.0 leverledger.xyz
 0.0.0.0 leverlinear.com
 0.0.0.0 leveropacous.com
+0.0.0.0 leverscurtaxe.com
 0.0.0.0 leverstakemere.com
 0.0.0.0 leverti.shop
 0.0.0.0 leverup-dex.com
@@ -1235164,6 +1235180,7 @@
 0.0.0.0 nfhkpcckw.org
 0.0.0.0 nfhtvhbsaiwwamiui.com
 0.0.0.0 nfhvxhefuevwh.website
+0.0.0.0 nfhyeymoglzqx.online
 0.0.0.0 nfhzgaorutyel.online
 0.0.0.0 nfigcif.com
 0.0.0.0 nfihz.belliwelli.com
@@ -1243817,6 +1243834,7 @@
 0.0.0.0 noccdemwoxxt.space
 0.0.0.0 nocchigoods.shop
 0.0.0.0 nocdncnjaujhd.site
+0.0.0.0 nocencealima.com
 0.0.0.0 nocensor.work
 0.0.0.0 nocensura.com
 0.0.0.0 noch-duraka-lordfilm.cfd
@@ -1263467,6 +1263485,7 @@
 0.0.0.0 ocjbbuqrytuvojmps.com
 0.0.0.0 ocjfmzafydzky.site
 0.0.0.0 ocjgu.vivobarefoot.com
+0.0.0.0 ocjhqsbhoyuht.website
 0.0.0.0 ocjhte.estoque.com.br
 0.0.0.0 ocjlqmaycfuocekba.org
 0.0.0.0 ocjoftgcacu.in
@@ -1263908,6 +1263927,7 @@
 0.0.0.0 ocwwqgwnudk.com
 0.0.0.0 ocwyffjv.org
 0.0.0.0 ocx.umeng.com
+0.0.0.0 ocxahnpfnthdg.space
 0.0.0.0 ocxbhdjvvgwtaj.com
 0.0.0.0 ocxjgzakyw.com
 0.0.0.0 ocxlihabtozf.com
@@ -1300921,6 +1300941,7 @@
 0.0.0.0 outgrewsora.click
 0.0.0.0 outgrewunscaly.click
 0.0.0.0 outgrowing-ag.org
+0.0.0.0 outgunsbraccio.com
 0.0.0.0 outh-x.com
 0.0.0.0 outheelrelict.com
 0.0.0.0 outhitharbor.com
@@ -1338684,6 +1338705,7 @@
 0.0.0.0 pillsofecho.com
 0.0.0.0 pillsonlineservices.com
 0.0.0.0 pillspass.com
+0.0.0.0 pillspostbag.click
 0.0.0.0 pillsshop.live
 0.0.0.0 pillulesiering.com
 0.0.0.0 pilluvideot.com
@@ -1380191,6 +1380213,7 @@
 0.0.0.0 positive-whatsapp.com.cn
 0.0.0.0 positive.com.pt
 0.0.0.0 positiveaboutms.com
+0.0.0.0 positiveankle.com
 0.0.0.0 positivebrook.com
 0.0.0.0 positivecello.com
 0.0.0.0 positiveconnectionstotheworld.com
@@ -1416192,6 +1416215,7 @@
 0.0.0.0 qsx.casino
 0.0.0.0 qsxegeamokb.org
 0.0.0.0 qsxlodlu.com
+0.0.0.0 qsxmlczgojkfr.space
 0.0.0.0 qsxmydmvcwifwxkvb.org
 0.0.0.0 qsxysklnkw.org
 0.0.0.0 qsy0k3m.garden
@@ -1437969,6 +1437993,7 @@
 0.0.0.0 reaveryreplan.com
 0.0.0.0 reavesforclerk.com
 0.0.0.0 reavo-office.com
+0.0.0.0 reavowsecoslocule.cyou
 0.0.0.0 reavowvrilled.cyou
 0.0.0.0 reawaitinsoleapodan.cyou
 0.0.0.0 reawxqjqhaonrxokk.org
@@ -1467400,6 +1467425,7 @@
 0.0.0.0 roihunter.com
 0.0.0.0 roikingdom.com
 0.0.0.0 roikxmhobvndnsccl.com
+0.0.0.0 roilayensttruish.cyou
 0.0.0.0 roilcfw.xyz
 0.0.0.0 roildauted.qpon
 0.0.0.0 roiledmoats.com
@@ -1550750,6 +1550776,7 @@
 0.0.0.0 sjslbithvrocovuhs.org
 0.0.0.0 sjsmartcontent.org
 0.0.0.0 sjsmartcontent.ru
+0.0.0.0 sjsnodlpuqmta.online
 0.0.0.0 sjsqelfptlcomsltn.org
 0.0.0.0 sjssecuritysolution.live
 0.0.0.0 sjsslimexbmkwccej.org
@@ -1566951,6 +1566978,7 @@
 0.0.0.0 smashedsailytuscan.cyou
 0.0.0.0 smashedvinyl.com
 0.0.0.0 smashhcasino.com
+0.0.0.0 smashing64.com
 0.0.0.0 smashingcasino-review.com
 0.0.0.0 smashingcasino.com
 0.0.0.0 smashingmods.fandom.com
@@ -1580322,6 +1580350,7 @@
 0.0.0.0 solidasecurovia.digital
 0.0.0.0 solidasecurovia.live
 0.0.0.0 solidaura.mobi
+0.0.0.0 solidbead.biz
 0.0.0.0 solidbet777.co
 0.0.0.0 solidbitshop.com
 0.0.0.0 solidblackjack.com
@@ -1613291,6 +1613320,7 @@
 0.0.0.0 srqxx.com
 0.0.0.0 srrdb.com
 0.0.0.0 srrealestate.techzonecam.com
+0.0.0.0 srrierbhjvmjw.online
 0.0.0.0 srrkfw.laurastar.ru
 0.0.0.0 srrledger.com
 0.0.0.0 srrleyz.com
@@ -1649003,6 +1649033,7 @@
 0.0.0.0 stokedge.shop
 0.0.0.0 stokedhouse.shop
 0.0.0.0 stokedhub.shop
+0.0.0.0 stokedroster.cfd
 0.0.0.0 stokedshop.shop
 0.0.0.0 stokercashel.com
 0.0.0.0 stokes.ie
@@ -1683711,6 +1683742,7 @@
 0.0.0.0 tbyh5.com
 0.0.0.0 tbyh7.com
 0.0.0.0 tbyh9.com
+0.0.0.0 tbykstxvosvcg.space
 0.0.0.0 tbylvshqxfp.net
 0.0.0.0 tbyrdolgkcicpajek.org
 0.0.0.0 tbyt.club
@@ -1692632,6 +1692664,7 @@
 0.0.0.0 telugunocence.click
 0.0.0.0 telugupalakkad.com
 0.0.0.0 telugustories99.com
+0.0.0.0 teluguunoily.cfd
 0.0.0.0 teluguwhatsappstatus.com
 0.0.0.0 telujnt777.xyz
 0.0.0.0 teluk16.info
@@ -1775367,39 +1775400,3 @@
 0.0.0.0 ufmysjho.com
 0.0.0.0 ufnbeo.rudiastory.co.kr
 0.0.0.0 ufnbgh.meierq.com
-0.0.0.0 ufncvw.info
-0.0.0.0 ufnfkklmwtuv.space
-0.0.0.0 ufnfrrubboarosmat.org
-0.0.0.0 ufnigypxq.info
-0.0.0.0 ufnkti.belleetbio.com
-0.0.0.0 ufnmjsvwotjeiswly.org
-0.0.0.0 ufnmrfiqivwpecorf.org
-0.0.0.0 ufnpjhntljgqoemmu.org
-0.0.0.0 ufnptlihjg.biz
-0.0.0.0 ufntczcids.biz
-0.0.0.0 ufntpboixtvsjvohc.org
-0.0.0.0 ufnuslrijpioclfdv.org
-0.0.0.0 ufnvlmiv.info
-0.0.0.0 ufnwa.com
-0.0.0.0 ufnxqdxxaixsfjcee.org
-0.0.0.0 ufnzsv.electrolider.com
-0.0.0.0 ufo-okx.com.cn
-0.0.0.0 ufo-rogaland.com
-0.0.0.0 ufo-slot.online
-0.0.0.0 ufo-whats-app.com.cn
-0.0.0.0 ufo168.asia
-0.0.0.0 ufo189.net
-0.0.0.0 ufo3721.com
-0.0.0.0 ufo4dvip.xyz
-0.0.0.0 ufo77.shop
-0.0.0.0 ufo777a.com
-0.0.0.0 ufo777gacor.asia
-0.0.0.0 ufo777gas.com
-0.0.0.0 ufo777link.com
-0.0.0.0 ufo777paten.com
-0.0.0.0 ufo777qq.com
-0.0.0.0 ufo777slot.xyz
-0.0.0.0 ufo79-win.org
-0.0.0.0 ufo9-casino-au.com
-0.0.0.0 ufo9-casino-au.online
-0.0.0.0 ufo9-casino-official-au.com
