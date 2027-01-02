@@ -1,46 +1,4 @@
-# CyberPlusSecurity DNS Blockliste (Pi-hole HOSTS) – Stand: 2027-01-02 14:00:55
-0.0.0.0 smurfsbet-s.com
-0.0.0.0 smurfsoft.com
-0.0.0.0 smurtigcnxnrusicj.org
-0.0.0.0 smurtlegen.click
-0.0.0.0 smushcore.click
-0.0.0.0 smusoa.smu.edu.sg
-0.0.0.0 smusoe.smu.edu.sg
-0.0.0.0 smutrecipes.com
-0.0.0.0 smutserver.com
-0.0.0.0 smutstone.com
-0.0.0.0 smuttinessfeline.info
-0.0.0.0 smuufy.com
-0.0.0.0 smuwaixr.info
-0.0.0.0 smuyphsl.smu.edu.sg
-0.0.0.0 smuywkb.org
-0.0.0.0 smv.to
-0.0.0.0 smvacktvr.info
-0.0.0.0 smvaki.cfd
-0.0.0.0 smvbc.org
-0.0.0.0 smvdevc.info
-0.0.0.0 smvhlnmefmvgedhve.org
-0.0.0.0 smvisa.co.il
-0.0.0.0 smvmtnlvqymso.online
-0.0.0.0 smvmvkpj.com
-0.0.0.0 smvocdnxusp.com
-0.0.0.0 smvotx.sweatband.com
-0.0.0.0 smvr-casino.buzz
-0.0.0.0 smvrwg.info
-0.0.0.0 smvvfrvholaflpy.org
-0.0.0.0 smvvv.com
-0.0.0.0 smvxwnlahkdea.online
-0.0.0.0 smvzefazmg.cc
-0.0.0.0 smwadnuydogrh.space
-0.0.0.0 smwcentral.net
-0.0.0.0 smweuufujeccptjtm.net
-0.0.0.0 smwfoxtmhfrrgipmr.org
-0.0.0.0 smwfpqehducfjvyen.net
-0.0.0.0 smwh168.com
-0.0.0.0 smwjonline.shop
-0.0.0.0 smwjqy.com
-0.0.0.0 smwkdmnolihlbolxfl.com
-0.0.0.0 smwkdvkgzy.org
+# CyberPlusSecurity DNS Blockliste (Pi-hole HOSTS) – Stand: 2027-01-02 19:07:47
 0.0.0.0 smwmxmbioleeqi.xyz
 0.0.0.0 smwmzdvz.info
 0.0.0.0 smwoe.com
@@ -8021,7 +7979,6 @@
 0.0.0.0 soliaprueba.afiliacontlgo.site
 0.0.0.0 solice-energie.fr
 0.0.0.0 solicitafacilpersonas.click
-0.0.0.0 solicitalo.emprendealinstante.click
 0.0.0.0 solicitar-creditoaddi.okvendo.net
 0.0.0.0 solicitartdcbnc2026ahora.zya.me
 0.0.0.0 solicitationism.site
@@ -28046,7 +28003,6 @@
 0.0.0.0 sp.zoe-online.org
 0.0.0.0 sp0.baidu.com
 0.0.0.0 sp02.casino
-0.0.0.0 sp0ct-nelvax-biz-qornem-welrix.pages.dev
 0.0.0.0 sp0ct-vorqix-biz-xelrem-delvak.pages.dev
 0.0.0.0 sp0m.net
 0.0.0.0 sp0rts.xyz
@@ -28067,7 +28023,6 @@
 0.0.0.0 sp10ct-rurek-biz8-folim-maven.pages.dev
 0.0.0.0 sp10ct10-nurlek-biz-qavemi-zavra.pages.dev
 0.0.0.0 sp11.casino
-0.0.0.0 sp11ct-felnor-biz8-tarsik-velmor.pages.dev
 0.0.0.0 sp11ct-hormek-biz8-velnix-drasor.pages.dev
 0.0.0.0 sp11ct-melsar-biz8-ronvek-ladrix.pages.dev
 0.0.0.0 sp11ct-polnix-biz8-zarsel-havrek.pages.dev
@@ -28102,13 +28057,13 @@
 0.0.0.0 sp20ct-sarnix-biz-kelqom-vorlek.pages.dev
 0.0.0.0 sp211315.sitebeat.crazydomains.com
 0.0.0.0 sp22ct-vemur-biz-kelu-pani.pages.dev
-0.0.0.0 sp22ct-zanik-biz-kemav-vonad.pages.dev
 0.0.0.0 sp246812.sitebeat.crazydomains.com
 0.0.0.0 sp248730.sitebeat.crazydomains.com
 0.0.0.0 sp280715.sitebeat.crazydomains.com
 0.0.0.0 sp2828.xyz
 0.0.0.0 sp28ct5-nolvi-biz-zemur-fakti.pages.dev
 0.0.0.0 sp28ct5-ravzuni-biz-melkaro-9q7.pages.dev
+0.0.0.0 sp28ct5-zemro-biz-murvi-felun.pages.dev
 0.0.0.0 sp29ct-zemik-biz-rulro-vakti.pages.dev
 0.0.0.0 sp29ct-zemur-biz-lakti-fervo.pages.dev
 0.0.0.0 sp2s818.com
@@ -28120,6 +28075,7 @@
 0.0.0.0 sp3.baidu.com
 0.0.0.0 sp3.casino
 0.0.0.0 sp3.poker
+0.0.0.0 sp30ct-kurel-biz-mavok-zonad.pages.dev
 0.0.0.0 sp30ct-qalik-biz-nurev-zomak.pages.dev
 0.0.0.0 sp30ct-vemik-biz-qoral-zadex.pages.dev
 0.0.0.0 sp30ct-zemal-biz-turik-novex.pages.dev
@@ -30116,7 +30072,6 @@
 0.0.0.0 specialllama.com
 0.0.0.0 specialllm.com
 0.0.0.0 specialmdassortment.com
-0.0.0.0 specialmessageforyou-109092.weeblysite.com
 0.0.0.0 specialmoon.xyz
 0.0.0.0 specialna.com
 0.0.0.0 specialnalekaren.com
@@ -30779,6 +30734,7 @@
 0.0.0.0 spelcasino-zone-sverige10.online
 0.0.0.0 speldv.pics
 0.0.0.0 speleanbit.click
+0.0.0.0 speleanfucate.com
 0.0.0.0 spelen-b7casino.com
 0.0.0.0 spelen-lalabet.com
 0.0.0.0 spelenbahiscasino.nl
@@ -31000,7 +30956,6 @@
 0.0.0.0 spezzbrank.casa
 0.0.0.0 spezzcazze.store
 0.0.0.0 spf-crypto.com
-0.0.0.0 spf-finances-belgium.com
 0.0.0.0 spf-finances-gouv.info
 0.0.0.0 spf.bio
 0.0.0.0 spf.js-min.site
@@ -71703,7 +71658,6 @@
 0.0.0.0 startapps-ledgracdn.apper.so
 0.0.0.0 startapps.apper.so
 0.0.0.0 startappservice.com
-0.0.0.0 startaproverify.86235812123.com
 0.0.0.0 startasignbusiness.com
 0.0.0.0 startastar.xyz
 0.0.0.0 startatabogadosnow.site
@@ -71755,7 +71709,6 @@
 0.0.0.0 started-trezor-io.webstudio.so
 0.0.0.0 started-trezrs.zapier.app
 0.0.0.0 started-zerion.apper.so
-0.0.0.0 startedcdn.wixstudio.com
 0.0.0.0 startedio-trezencdn.wixstudio.com
 0.0.0.0 startek-usa.com
 0.0.0.0 startekbv.com
@@ -82961,7 +82914,6 @@
 0.0.0.0 stella-mccartney.de
 0.0.0.0 stella-nova.click
 0.0.0.0 stella-ops.org
-0.0.0.0 stella-pink-nine.vercel.app
 0.0.0.0 stella-rnanopoint.click
 0.0.0.0 stella-rnodecore.digital
 0.0.0.0 stella-rpoint.click
@@ -110080,6 +110032,7 @@
 0.0.0.0 szpro360.com
 0.0.0.0 szprzowo.info
 0.0.0.0 szpsaq.com
+0.0.0.0 szpsesnlcqzbk.space
 0.0.0.0 szpsxziaito.info
 0.0.0.0 szpuey.com
 0.0.0.0 szpypq.garden
@@ -112651,6 +112604,7 @@
 0.0.0.0 t.y8.com
 0.0.0.0 t.yalebulldogs.com
 0.0.0.0 t.yes.pl
+0.0.0.0 t.yesware.com
 0.0.0.0 t.yogabars.in
 0.0.0.0 t.yookme.cc
 0.0.0.0 t.yotoplay.com
@@ -119261,7 +119215,6 @@
 0.0.0.0 talktalk.kalpa.adametline.com
 0.0.0.0 talktalkemail.plutio.com
 0.0.0.0 talktalkfor-everyone-108496.square.site
-0.0.0.0 talktalkinfo1.weebly.com
 0.0.0.0 talktalkmyaccount.co.uk
 0.0.0.0 talktalknotificationupdate1.weebly.com
 0.0.0.0 talktktkuzb.sbs
@@ -128154,7 +128107,6 @@
 0.0.0.0 techgzone.com
 0.0.0.0 techhbs.com
 0.0.0.0 techhead.co
-0.0.0.0 techhelp-desktop.wixstudio.com
 0.0.0.0 techhelptti.com
 0.0.0.0 techhomede.com
 0.0.0.0 techhouse.app
@@ -135971,6 +135923,7 @@
 0.0.0.0 telux.org
 0.0.0.0 teluxeveja.info
 0.0.0.0 telv1pohjub9w.net
+0.0.0.0 telvani-mpt-farqexo-h1x8le67.pages.dev
 0.0.0.0 telvarenzo-platinumwindfall.click
 0.0.0.0 telvarino-silverforestwing.click
 0.0.0.0 telvarith-winterharvest.click
@@ -158127,6 +158080,7 @@
 0.0.0.0 thtrsihwdznav.site
 0.0.0.0 thtruth.com
 0.0.0.0 thttqgypc.com
+0.0.0.0 thtultrapro.com
 0.0.0.0 thtxwrlksiyb.space
 0.0.0.0 thtzgetxf.info
 0.0.0.0 thu-ipad-05.cfd
@@ -171130,6 +171084,7 @@
 0.0.0.0 tokenverify.live
 0.0.0.0 tokenviacasinogoods-au.com
 0.0.0.0 tokenviacasinogoods.com
+0.0.0.0 tokenvim-cdn05-hk45.autos
 0.0.0.0 tokenvivacious.shop
 0.0.0.0 tokenw.xyz
 0.0.0.0 tokenwalks.com
@@ -245361,7 +245316,6 @@
 0.0.0.0 updatemybilling.com
 0.0.0.0 updatemybillingdisney.com
 0.0.0.0 updatemygpsdevice.com
-0.0.0.0 updatenetfx.com
 0.0.0.0 updatenow.pro
 0.0.0.0 updatenumberlogin.com
 0.0.0.0 updateocean.com
@@ -245619,6 +245573,7 @@
 0.0.0.0 upgarder.net
 0.0.0.0 upgaruda55.com
 0.0.0.0 upgathervault.click
+0.0.0.0 upgazestauts.com
 0.0.0.0 upgazette.com
 0.0.0.0 upgbmubhzrmyn.site
 0.0.0.0 upgehts.agency
@@ -245744,7 +245699,6 @@
 0.0.0.0 uphloll-xlugnm-io.godaddysites.com
 0.0.0.0 uphnbpa.shop
 0.0.0.0 uphol.de
-0.0.0.0 uphold-cdn-eng.pages.dev
 0.0.0.0 uphold-com.pro
 0.0.0.0 uphold-en.zapier.app
 0.0.0.0 uphold-io.meku.app
@@ -249991,6 +249945,7 @@
 0.0.0.0 us123movies.online
 0.0.0.0 us12web.us
 0.0.0.0 us12webzoom.com
+0.0.0.0 us14.admin.mailchimp.com
 0.0.0.0 us14web-zoom.com
 0.0.0.0 us155webzoom.live
 0.0.0.0 us15web-zoom.com
@@ -255163,6 +255118,7 @@
 0.0.0.0 uuitkpsq.biz
 0.0.0.0 uuitwxg.com
 0.0.0.0 uuiuswiekydmikcwl.org
+0.0.0.0 uuj8x6ekxt7ur5.cfd
 0.0.0.0 uuj94dd.cn
 0.0.0.0 uujflm.info
 0.0.0.0 uujknypg.yachts
@@ -260437,6 +260393,7 @@
 0.0.0.0 vaguioworks.click
 0.0.0.0 vaguish.reinatwitted.qpon
 0.0.0.0 vaguishtrepak.com
+0.0.0.0 vaguityapsisgoalee.cyou
 0.0.0.0 vaguitypurrah.com
 0.0.0.0 vagwaikpkktwhmmnagil.com
 0.0.0.0 vagxib.com
@@ -275908,7 +275865,6 @@
 0.0.0.0 velyoraq.com
 0.0.0.0 velyra-platform.org
 0.0.0.0 velzantix.com
-0.0.0.0 velzari-ruldoro-dazmari.pages.dev
 0.0.0.0 velzewool.com
 0.0.0.0 velzira.shop
 0.0.0.0 velzora.cyou
@@ -287085,7 +287041,6 @@
 0.0.0.0 vinelethoner.com
 0.0.0.0 vinelwrhmqzsd.site
 0.0.0.0 vinema.ru
-0.0.0.0 vineraf-309-jolity862-kielai.pages.dev
 0.0.0.0 vinero.at
 0.0.0.0 vinerteen.com
 0.0.0.0 vines-2-wines.com
@@ -287529,7 +287484,6 @@
 0.0.0.0 vinted.oferta5080146pl.click
 0.0.0.0 vinted.oferta73289.click
 0.0.0.0 vinted.oferta828331pl.click
-0.0.0.0 vinted.oferta83921.click
 0.0.0.0 vinted.ord3raccept.icu
 0.0.0.0 vinted.order1021.me
 0.0.0.0 vinted.order102126.me
@@ -295235,7 +295189,6 @@
 0.0.0.0 vmhxyktqaogfpctnp.com
 0.0.0.0 vmhylgscatxhcapov.org
 0.0.0.0 vmhytperkjxpqwskw.org
-0.0.0.0 vmi3849780.contaboserver.net
 0.0.0.0 vmi3863786.contaboserver.net
 0.0.0.0 vmi3868590.contaboserver.net
 0.0.0.0 vmib37bx21.com
@@ -306254,6 +306207,7 @@
 0.0.0.0 vqab.de
 0.0.0.0 vqabxmqws.com
 0.0.0.0 vqacuk.org
+0.0.0.0 vqadtpsiuphqu.space
 0.0.0.0 vqafjamsihskopptg.org
 0.0.0.0 vqajdr.info
 0.0.0.0 vqajxckhpssyvqjkf.org
@@ -319893,6 +319847,7 @@
 0.0.0.0 waronusd1.info
 0.0.0.0 waronusd1.ltd
 0.0.0.0 waronusds1.com
+0.0.0.0 warorifameuse.rest
 0.0.0.0 warp-cs.fun
 0.0.0.0 warp.media.net
 0.0.0.0 warp18x.com
@@ -326297,7 +326252,6 @@
 0.0.0.0 web.tegqrq.cc
 0.0.0.0 web.tegsht.cc
 0.0.0.0 web.tegtux.cc
-0.0.0.0 web.tegzni.top
 0.0.0.0 web.teiegrnmny.com
 0.0.0.0 web.tekgbortmm-web.shop
 0.0.0.0 web.telecoram.com
@@ -328889,7 +328843,6 @@
 0.0.0.0 websetra.top
 0.0.0.0 websetupglobe.com
 0.0.0.0 websfarm.org
-0.0.0.0 websfr.weebly.com
 0.0.0.0 webshare.io
 0.0.0.0 webshare01.onlinesecure365.com
 0.0.0.0 webshark.pl
@@ -335834,6 +335787,7 @@
 0.0.0.0 whatsapp-grupo.online
 0.0.0.0 whatsapp-gw.com
 0.0.0.0 whatsapp-gwlm.com.cn
+0.0.0.0 whatsapp-help-center.com
 0.0.0.0 whatsapp-helpdesk.my.id
 0.0.0.0 whatsapp-hey.com
 0.0.0.0 whatsapp-hey.com.cn
@@ -357903,7 +357857,6 @@
 0.0.0.0 wise-casino.net
 0.0.0.0 wise-general.com
 0.0.0.0 wise-gleam.com
-0.0.0.0 wise-grocery-039464.framer.app
 0.0.0.0 wise-ledger.com
 0.0.0.0 wise-lesson.com
 0.0.0.0 wise-market.net
@@ -361519,6 +361472,7 @@
 0.0.0.0 wodcass.com
 0.0.0.0 wodcekbtorohuerse.com
 0.0.0.0 wodcekbtorohuerse.net
+0.0.0.0 wodclrwzjtfyr.space
 0.0.0.0 woddieapiator.com
 0.0.0.0 woddka.casino
 0.0.0.0 wode.online
@@ -366190,6 +366144,7 @@
 0.0.0.0 wowterrific.com
 0.0.0.0 wowthta.com
 0.0.0.0 wowtop.shop
+0.0.0.0 wowtzipless.cfd
 0.0.0.0 wowufabet.com
 0.0.0.0 wowvbqhbmfqq.xyz
 0.0.0.0 wowvegas-bet.com
@@ -369779,6 +369734,7 @@
 0.0.0.0 wuhanlyy.com
 0.0.0.0 wuhanmingchen.com
 0.0.0.0 wuhanpartners.com
+0.0.0.0 wuhanpkuz.in
 0.0.0.0 wuhanqianshunkj.com
 0.0.0.0 wuhansanzhenzuqiujulebugw.net.cn
 0.0.0.0 wuhantaiyitangqudou.com
@@ -374793,6 +374749,7 @@
 0.0.0.0 wxuvtikeawhip.online
 0.0.0.0 wxuxyslgbtgea.space
 0.0.0.0 wxuywcwngghd.info
+0.0.0.0 wxvdfwkcriirl.online
 0.0.0.0 wxvebunweamjlwatj.org
 0.0.0.0 wxviyhyijcsh.info
 0.0.0.0 wxvlohprebyqhafqg.com
@@ -386645,6 +386602,7 @@
 0.0.0.0 xjjhk.com
 0.0.0.0 xjjhn.top
 0.0.0.0 xjjinzheng.com
+0.0.0.0 xjjkazrgwmpvk.space
 0.0.0.0 xjjkv.com
 0.0.0.0 xjjluq.asia
 0.0.0.0 xjjohtrrwdiyq.com
@@ -387129,7 +387087,6 @@
 0.0.0.0 xkpoabzb.info
 0.0.0.0 xkpq.net
 0.0.0.0 xkpqdgfbswhi.space
-0.0.0.0 xkpqr.net
 0.0.0.0 xkpqtyzjya.info
 0.0.0.0 xkprgcfskp.org
 0.0.0.0 xkprydkmhcgcofshc.org
@@ -399898,6 +399855,7 @@
 0.0.0.0 xvkowsvlghqz.com
 0.0.0.0 xvkseveojmvjk.space
 0.0.0.0 xvktbikwsdulntggc.org
+0.0.0.0 xvlagzikupfpa.site
 0.0.0.0 xvlax17i8x704ri.sbs
 0.0.0.0 xvlcbwen.info
 0.0.0.0 xvlenrxvkeoowenee.com
@@ -404707,6 +404665,7 @@
 0.0.0.0 yahoogambling.com
 0.0.0.0 yahoogooglefacts.com
 0.0.0.0 yahoohello.com
+0.0.0.0 yahooinbox-bolu.onrender.com
 0.0.0.0 yahooip.net
 0.0.0.0 yahooismtech.digital
 0.0.0.0 yahoojagged.com
@@ -417794,6 +417753,7 @@
 0.0.0.0 ynloxwx.info
 0.0.0.0 ynlqmp.info
 0.0.0.0 ynlskjr7.com
+0.0.0.0 ynltxlarpvrgq.online
 0.0.0.0 ynlucjumrddkg.website
 0.0.0.0 ynlvyoubuluo04.com
 0.0.0.0 ynlxgoqadoxhtkqqc.org
@@ -434099,7 +434059,6 @@
 0.0.0.0 zeny.pw
 0.0.0.0 zenyourself.net
 0.0.0.0 zenyvyrax.online
-0.0.0.0 zenzej2.pages.dev
 0.0.0.0 zenzerkinfo.site
 0.0.0.0 zenzestcapitalb.com
 0.0.0.0 zenzivaxoris.info
@@ -438898,6 +438857,7 @@
 0.0.0.0 zimqqfhrxr.info
 0.0.0.0 zimran.net
 0.0.0.0 zimrights.co.zw
+0.0.0.0 zimrjpvthuhvi.online
 0.0.0.0 zims.online
 0.0.0.0 zimtcar.com
 0.0.0.0 zimtekpk.com
@@ -440523,6 +440483,7 @@
 0.0.0.0 zktestech.com
 0.0.0.0 zkthblsr.shebaonline.org
 0.0.0.0 zkthg.spoutwater.com
+0.0.0.0 zktmoihxycdac.online
 0.0.0.0 zktoken.com
 0.0.0.0 zktoken.org
 0.0.0.0 zktscz.net
